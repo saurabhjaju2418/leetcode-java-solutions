@@ -1,6 +1,6 @@
 # Roadmap
 
-Goal: grow this repository from the first batch of 50 solutions toward as
+Goal: grow this repository from the first batches of solutions toward as
 complete a coverage of LeetCode's free problem set as is practical, in
 reviewable batches, without ever copying problem statements or other
 people's solutions.
@@ -23,16 +23,22 @@ Sliding Window, Stack, Binary Search, Linked List, Trees, Heap / Priority
 Queue, Backtracking, Graphs, and Dynamic Programming - the core pattern set
 that most interview loops draw from.
 
+**Batch 2 (done): 50 more problems, 100 total** (23 Easy, 68 Medium, 9 Hard)
+across 16 patterns. This batch finished the **Blind 75** list and started on
+NeetCode 150, adding five new pattern packages: Bit Manipulation, Intervals,
+Greedy, Matrix, and Trie. Every solution has unit tests (88 test methods in
+10 test classes covering all 100 solutions).
+
 ## Phase 1 - Finish the curated lists
 
 Complete the well-known interview shortlists first, pattern by pattern,
 because they give the best coverage per problem:
 
-1. Remaining **Blind 75** problems (intervals, greedy, bit manipulation,
-   tries, advanced graphs are the main new patterns here).
-2. Remaining **NeetCode 150** problems (adds 2-D dynamic programming,
-   advanced trees, and more graph variants).
-3. Remaining **Top Interview 150** problems (adds matrix, math, and
+1. ~~Remaining **Blind 75** problems~~ - **complete** as of batch 2.
+2. Remaining **NeetCode 150** problems (next batch: roughly 50 problems
+   covering the rest of the list - advanced graphs, 2-D dynamic
+   programming, and more tree/heap variants).
+3. Remaining **Top Interview 150** problems (adds math, geometry, and
    divide-and-conquer coverage).
 
 Each list is added in pattern-sized batches (roughly 10-25 problems per

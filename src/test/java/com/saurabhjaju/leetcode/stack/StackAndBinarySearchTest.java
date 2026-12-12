@@ -64,7 +64,7 @@ class StackAndBinarySearchTest {
         assertFalse(new P0074SearchA2DMatrix().searchMatrix(matrix, 13));
 
         assertEquals(1, new P0153FindMinimumInRotatedSortedArray().findMin(new int[] {3, 4, 5, 1, 2}));
-        assertEquals(0, new P0153FindMinimumInRotatedSortedArray().findMin(new int[] {11, 13, 15, 17}));
+        assertEquals(11, new P0153FindMinimumInRotatedSortedArray().findMin(new int[] {11, 13, 15, 17}));
         assertEquals(1, new P0153FindMinimumInRotatedSortedArray().findMin(new int[] {1}));
 
         P0033SearchInRotatedSortedArray rotated = new P0033SearchInRotatedSortedArray();

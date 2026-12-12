@@ -10,13 +10,14 @@ Path: `src/main/java/com/saurabhjaju/leetcode/<pattern>/P<NNNN><Name>.java`
 
 - `<pattern>` is the lowercase package for the pattern, e.g. `arrays`,
   `twopointers`, `slidingwindow`, `binarysearch`, `linkedlist`, `trees`,
-  `heap`, `backtracking`, `graphs`, `dynamicprogramming`.
+  `heap`, `backtracking`, `graphs`, `dynamicprogramming`,
+  `bitmanipulation`, `intervals`, `greedy`, `matrix`, `trie`.
 - `<NNNN>` is the problem number zero-padded to four digits, e.g. `P0001`.
 - `<Name>` is the problem title in PascalCase, e.g. `TwoSum`.
 - The public class name must match the file name exactly.
 - Use the LeetCode-style method signature so the solution can be pasted into
   LeetCode for verification. Shared node types live in
-  `com.saurabhjaju.leetcode.model` (`ListNode`, `TreeNode`).
+  `com.saurabhjaju.leetcode.model` (`ListNode`, `TreeNode`, `Node`).
 
 File skeleton:
 
