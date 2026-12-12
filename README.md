@@ -1,9 +1,26 @@
-# LeetCode Solutions in Java
+<div align="center">
 
-![Java 21](https://img.shields.io/badge/Java-21-orange)
-![Maven](https://img.shields.io/badge/Build-Maven-blue)
-![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)
-![Problems solved](https://img.shields.io/badge/Solved-50-brightgreen)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=LeetCode%20in%20Java&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Original%20solutions%20by%20Saurabh%20Jaju&descAlignY=58&descSize=18" width="100%" alt="LeetCode in Java — original solutions by Saurabh Jaju"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=50+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 50 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
+
+<br/>
+
+![Java 21](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+[![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml)
+![Solved](https://img.shields.io/badge/Solved-50-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
+![Forks](https://img.shields.io/github/forks/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
+![Last commit](https://img.shields.io/github/last-commit/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=git&logoColor=white)
+
+<img src="https://skillicons.dev/icons?i=java,maven,git,github,vscode&theme=dark" alt="Java, Maven, Git, GitHub, VS Code"/>
+
+### 🟢 16 Easy &nbsp;•&nbsp; 🟡 32 Medium &nbsp;•&nbsp; 🔴 2 Hard &nbsp;•&nbsp; 🧩 11 Patterns &nbsp;•&nbsp; ✅ Tests for all 50
+
+</div>
 
 Original Java 21 solutions to LeetCode problems, organised by algorithmic
 pattern, with a short explanation of the approach and the time/space
@@ -29,20 +46,20 @@ in batches is in [docs/ROADMAP.md](docs/ROADMAP.md); the recipe for adding a
 new problem is in [docs/TEMPLATE.md](docs/TEMPLATE.md). A machine-readable
 index of every solution lives in [problems.json](problems.json).
 
-| Pattern | Solved |
-|---------|--------|
-| Arrays & Hashing | 8 |
-| Two Pointers | 5 |
-| Sliding Window | 4 |
-| Stack | 4 |
-| Binary Search | 5 |
-| Linked List | 5 |
-| Trees | 6 |
-| Heap / Priority Queue | 3 |
-| Backtracking | 3 |
-| Graphs | 2 |
-| Dynamic Programming | 5 |
-| **Total** | **50** |
+| Pattern | Solved | Progress |
+|---------|-------:|----------|
+| Arrays & Hashing | 8 | ████████ |
+| Two Pointers | 5 | █████░░░ |
+| Sliding Window | 4 | ████░░░░ |
+| Stack | 4 | ████░░░░ |
+| Binary Search | 5 | █████░░░ |
+| Linked List | 5 | █████░░░ |
+| Trees | 6 | ██████░░ |
+| Heap / Priority Queue | 3 | ███░░░░░ |
+| Backtracking | 3 | ███░░░░░ |
+| Graphs | 2 | ██░░░░░░ |
+| Dynamic Programming | 5 | █████░░░ |
+| **Total** | **50** | **Batch 1 complete 🚀** |
 
 ## Index
 
@@ -201,13 +218,26 @@ out of scope.
 
 ## Author
 
-**Saurabh Jaju** - Java / Spring Boot engineer.
+<div align="center">
 
-- GitHub: [github.com/saurabhjaju2418](https://github.com/saurabhjaju2418)
-- LinkedIn: [linkedin.com/in/saurabhjaju](https://www.linkedin.com/in/saurabhjaju)
+**Saurabh Jaju** — Senior Software Engineer | Java, Spring Boot, Microservices, Cloud & AI-Assisted Engineering | Dubai 🇦🇪
+
+[![GitHub](https://img.shields.io/badge/GitHub-saurabhjaju2418-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saurabhjaju2418)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saurabhjaju-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabhjaju)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/saurabh-jaju-ef70xp2xidpxhm/YMLxpOZcHkz6q7ejZBx0lxsiiAZaUWvBNpnQ0K1xmP0)
+
+<img src="https://github-readme-stats.vercel.app/api?username=saurabhjaju2418&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Saurabh Jaju GitHub stats"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=saurabhjaju2418&theme=tokyonight&hide_border=true" alt="Saurabh Jaju GitHub streak"/>
+
+
+⭐ **If this repo helps your interview prep, a star is appreciated!** ⭐
+
+</div>
 
 ## License
 
-MIT - see [LICENSE](LICENSE). The license covers the original code and
+MIT — see [LICENSE](LICENSE). The license covers the original code and
 explanations in this repository only; it does not cover LeetCode problem
 statements, which are not included here.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt=""/>
