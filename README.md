@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=LeetCode%20in%20Java&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Original%20solutions%20by%20Saurabh%20Jaju&descAlignY=58&descSize=18" width="100%" alt="LeetCode in Java — original solutions by Saurabh Jaju"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=180+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 180 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=190+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 190 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
 
 <br/>
 
@@ -10,7 +10,7 @@
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 [![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml)
-![Solved](https://img.shields.io/badge/Solved-180-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-190-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
 ![Forks](https://img.shields.io/github/forks/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=java,maven,git,github,vscode&theme=dark" alt="Java, Maven, Git, GitHub, VS Code"/>
 
-### 🟢 41 Easy &nbsp;•&nbsp; 🟡 116 Medium &nbsp;•&nbsp; 🔴 23 Hard &nbsp;•&nbsp; 🧩 18 Patterns &nbsp;•&nbsp; ✅ Tests for all 180
+### 🟢 46 Easy &nbsp;•&nbsp; 🟡 121 Medium &nbsp;•&nbsp; 🔴 23 Hard &nbsp;•&nbsp; 🧩 18 Patterns &nbsp;•&nbsp; ✅ Tests for all 190
 
 </div>
 
@@ -30,7 +30,7 @@ record of problem-solving practice.
 ## What this repo is - and is not
 
 - **It is:** my own solutions, written from scratch, with explanations in my
-  own words, plus unit tests covering every solution in batches 1-10.
+  own words, plus unit tests covering every solution in batches 1-11.
 - **It is not:** a copy of LeetCode content. Problem statements, examples,
   and constraints are **not** reproduced here - each entry links to the
   problem on [leetcode.com](https://leetcode.com) by number and title only.
@@ -40,7 +40,7 @@ record of problem-solving practice.
 
 ## Progress
 
-**Batches 1-10: 180 problems solved** - 41 Easy, 116 Medium,
+**Batches 1-11: 190 problems solved** - 46 Easy, 121 Medium,
 23 Hard - covering the patterns below. Batch 2 completed the
 **Blind 75** list and started on NeetCode 150.
 
@@ -63,7 +63,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | Stack | 8 | ████████░░░░░░░ |
 | Binary Search | 7 | ███████░░░░░░░░ |
 | Linked List | 16 | ███████████████ |
-| Trees | 19 | ███████████████ |
+| Trees | 29 | ███████████████ |
 | Heap / Priority Queue | 7 | ███████░░░░░░░░ |
 | Backtracking | 9 | █████████░░░░░░ |
 | Graphs | 10 | ██████████░░░░░ |
@@ -75,7 +75,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | Matrix | 5 | █████░░░░░░░░░░ |
 | Trie | 3 | ███░░░░░░░░░░░░ |
 | Math & Geometry | 8 | ████████░░░░░░░ |
-| **Total** | **180** | **Blind 75 complete 🎉** |
+| **Total** | **190** | **Blind 75 complete 🎉** |
 
 ## Index
 
@@ -179,7 +179,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | Medium | [P0061RotateList.java](src/main/java/com/saurabhjaju/leetcode/linkedlist/P0061RotateList.java) | O(n) | O(1) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | [P0148SortList.java](src/main/java/com/saurabhjaju/leetcode/linkedlist/P0148SortList.java) | O(n log n) | O(log n) |
 
-### Trees (19)
+### Trees (29)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -202,6 +202,16 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | [P0106ConstructBinaryTreeFromInorderAndPostorderTraversal.java](src/main/java/com/saurabhjaju/leetcode/trees/P0106ConstructBinaryTreeFromInorderAndPostorderTraversal.java) | O(n) | O(n) |
 | 117 | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | Medium | [P0117PopulatingNextRightPointersInEachNodeII.java](src/main/java/com/saurabhjaju/leetcode/trees/P0117PopulatingNextRightPointersInEachNodeII.java) | O(n) | O(1) extra |
 | 114 | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | Medium | [P0114FlattenBinaryTreeToLinkedList.java](src/main/java/com/saurabhjaju/leetcode/trees/P0114FlattenBinaryTreeToLinkedList.java) | O(n) | O(h) |
+| 112 | [Path Sum](https://leetcode.com/problems/path-sum/) | Easy | [P0112PathSum.java](src/main/java/com/saurabhjaju/leetcode/trees/P0112PathSum.java) | O(n) | O(h) |
+| 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | Medium | [P0129SumRootToLeafNumbers.java](src/main/java/com/saurabhjaju/leetcode/trees/P0129SumRootToLeafNumbers.java) | O(n) | O(h) |
+| 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | [P0173BinarySearchTreeIterator.java](src/main/java/com/saurabhjaju/leetcode/trees/P0173BinarySearchTreeIterator.java) | O(1) amortized | O(h) |
+| 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | Easy | [P0222CountCompleteTreeNodes.java](src/main/java/com/saurabhjaju/leetcode/trees/P0222CountCompleteTreeNodes.java) | O(log^2 n) | O(log n) |
+| 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | [P0236LowestCommonAncestorOfABinaryTree.java](src/main/java/com/saurabhjaju/leetcode/trees/P0236LowestCommonAncestorOfABinaryTree.java) | O(n) | O(h) |
+| 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | [P0637AverageOfLevelsInBinaryTree.java](src/main/java/com/saurabhjaju/leetcode/trees/P0637AverageOfLevelsInBinaryTree.java) | O(n) | O(w) |
+| 103 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | Medium | [P0103BinaryTreeZigzagLevelOrderTraversal.java](src/main/java/com/saurabhjaju/leetcode/trees/P0103BinaryTreeZigzagLevelOrderTraversal.java) | O(n) | O(w) |
+| 530 | [Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/) | Easy | [P0530MinimumAbsoluteDifferenceInBST.java](src/main/java/com/saurabhjaju/leetcode/trees/P0530MinimumAbsoluteDifferenceInBST.java) | O(n) | O(h) |
+| 111 | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | Easy | [P0111MinimumDepthOfBinaryTree.java](src/main/java/com/saurabhjaju/leetcode/trees/P0111MinimumDepthOfBinaryTree.java) | O(n) | O(h) |
+| 116 | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Medium | [P0116PopulatingNextRightPointersInEachNode.java](src/main/java/com/saurabhjaju/leetcode/trees/P0116PopulatingNextRightPointersInEachNode.java) | O(n) | O(1) extra |
 
 ### Heap / Priority Queue (7)
 
@@ -358,8 +368,8 @@ Requirements: JDK 21 and Maven 3.9+.
 mvn -B test
 ```
 
-Tests live in `src/test/java` (18 test classes, 168 test methods) and cover
-all 180 solutions from batches 1 to 10, including edge cases such as empty
+Tests live in `src/test/java` (19 test classes, 178 test methods) and cover
+all 190 solutions from batches 1 to 11, including edge cases such as empty
 inputs, duplicates, and unreachable targets. CI runs the same command on every push and pull request
 (see `.github/workflows/ci.yml`).
 

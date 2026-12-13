@@ -1978,5 +1978,115 @@
     "time": "O(n)",
     "space": "O(h)",
     "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
+  },
+  {
+    "number": 112,
+    "title": "Path Sum",
+    "slug": "path-sum",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0112PathSum.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/path-sum/"
+  },
+  {
+    "number": 129,
+    "title": "Sum Root to Leaf Numbers",
+    "slug": "sum-root-to-leaf-numbers",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0129SumRootToLeafNumbers.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers/"
+  },
+  {
+    "number": 173,
+    "title": "Binary Search Tree Iterator",
+    "slug": "binary-search-tree-iterator",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0173BinarySearchTreeIterator.java",
+    "time": "O(1) amortized",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/binary-search-tree-iterator/"
+  },
+  {
+    "number": 222,
+    "title": "Count Complete Tree Nodes",
+    "slug": "count-complete-tree-nodes",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0222CountCompleteTreeNodes.java",
+    "time": "O(log^2 n)",
+    "space": "O(log n)",
+    "url": "https://leetcode.com/problems/count-complete-tree-nodes/"
+  },
+  {
+    "number": 236,
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "slug": "lowest-common-ancestor-of-a-binary-tree",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0236LowestCommonAncestorOfABinaryTree.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+  },
+  {
+    "number": 637,
+    "title": "Average of Levels in Binary Tree",
+    "slug": "average-of-levels-in-binary-tree",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0637AverageOfLevelsInBinaryTree.java",
+    "time": "O(n)",
+    "space": "O(w)",
+    "url": "https://leetcode.com/problems/average-of-levels-in-binary-tree/"
+  },
+  {
+    "number": 103,
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "slug": "binary-tree-zigzag-level-order-traversal",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0103BinaryTreeZigzagLevelOrderTraversal.java",
+    "time": "O(n)",
+    "space": "O(w)",
+    "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+  },
+  {
+    "number": 530,
+    "title": "Minimum Absolute Difference in BST",
+    "slug": "minimum-absolute-difference-in-bst",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0530MinimumAbsoluteDifferenceInBST.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/"
+  },
+  {
+    "number": 111,
+    "title": "Minimum Depth of Binary Tree",
+    "slug": "minimum-depth-of-binary-tree",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0111MinimumDepthOfBinaryTree.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/"
+  },
+  {
+    "number": 116,
+    "title": "Populating Next Right Pointers in Each Node",
+    "slug": "populating-next-right-pointers-in-each-node",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0116PopulatingNextRightPointersInEachNode.java",
+    "time": "O(n)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/"
   }
 ]
