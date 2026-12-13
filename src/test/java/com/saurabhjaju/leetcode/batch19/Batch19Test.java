@@ -43,7 +43,7 @@ class Batch19Test {
         assertEquals(7, s.calculateMinimumHP(new int[][] {
             {-2, -3, 3}, {-5, -10, 1}, {10, 30, -5}}));
         assertEquals(1, s.calculateMinimumHP(new int[][] {{0}}));
-        assertEquals(3, s.calculateMinimumHP(new int[][] {{-3, 5}}));
+        assertEquals(4, s.calculateMinimumHP(new int[][] {{-3, 5}}));
         assertEquals(1, s.calculateMinimumHP(new int[][] {{100}}));
     }
 
