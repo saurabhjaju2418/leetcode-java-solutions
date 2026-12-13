@@ -2858,5 +2858,115 @@
     "time": "O(denominator)",
     "space": "O(denominator)",
     "url": "https://leetcode.com/problems/fraction-to-recurring-decimal/"
+  },
+  {
+    "number": 168,
+    "title": "Excel Sheet Column Title",
+    "slug": "excel-sheet-column-title",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0168ExcelSheetColumnTitle.java",
+    "time": "O(log26 n)",
+    "space": "O(log26 n)",
+    "url": "https://leetcode.com/problems/excel-sheet-column-title/"
+  },
+  {
+    "number": 171,
+    "title": "Excel Sheet Column Number",
+    "slug": "excel-sheet-column-number",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0171ExcelSheetColumnNumber.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/excel-sheet-column-number/"
+  },
+  {
+    "number": 174,
+    "title": "Dungeon Game",
+    "slug": "dungeon-game",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0174DungeonGame.java",
+    "time": "O(m * n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/dungeon-game/"
+  },
+  {
+    "number": 179,
+    "title": "Largest Number",
+    "slug": "largest-number",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0179LargestNumber.java",
+    "time": "O(n log n * k)",
+    "space": "O(n * k)",
+    "url": "https://leetcode.com/problems/largest-number/"
+  },
+  {
+    "number": 187,
+    "title": "Repeated DNA Sequences",
+    "slug": "repeated-dna-sequences",
+    "difficulty": "Medium",
+    "pattern": "Sliding Window",
+    "file": "src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0187RepeatedDnaSequences.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/repeated-dna-sequences/"
+  },
+  {
+    "number": 201,
+    "title": "Bitwise AND of Numbers Range",
+    "slug": "bitwise-and-of-numbers-range",
+    "difficulty": "Medium",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0201BitwiseAndOfNumbersRange.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/"
+  },
+  {
+    "number": 203,
+    "title": "Remove Linked List Elements",
+    "slug": "remove-linked-list-elements",
+    "difficulty": "Easy",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0203RemoveLinkedListElements.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-linked-list-elements/"
+  },
+  {
+    "number": 204,
+    "title": "Count Primes",
+    "slug": "count-primes",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0204CountPrimes.java",
+    "time": "O(n log log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/count-primes/"
+  },
+  {
+    "number": 214,
+    "title": "Shortest Palindrome",
+    "slug": "shortest-palindrome",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0214ShortestPalindrome.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/shortest-palindrome/"
+  },
+  {
+    "number": 216,
+    "title": "Combination Sum III",
+    "slug": "combination-sum-iii",
+    "difficulty": "Medium",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0216CombinationSumIII.java",
+    "time": "O(C(9, k))",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/combination-sum-iii/"
   }
 ]
