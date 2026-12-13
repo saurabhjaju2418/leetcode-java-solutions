@@ -1208,5 +1208,115 @@
     "time": "O(m * n)",
     "space": "O(m * n) worst-case stack",
     "url": "https://leetcode.com/problems/surrounded-regions/"
+  },
+  {
+    "number": 994,
+    "title": "Rotting Oranges",
+    "slug": "rotting-oranges",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0994RottingOranges.java",
+    "time": "O(m * n)",
+    "space": "O(m * n)",
+    "url": "https://leetcode.com/problems/rotting-oranges/"
+  },
+  {
+    "number": 210,
+    "title": "Course Schedule II",
+    "slug": "course-schedule-ii",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0210CourseScheduleII.java",
+    "time": "O(V + E)",
+    "space": "O(V + E)",
+    "url": "https://leetcode.com/problems/course-schedule-ii/"
+  },
+  {
+    "number": 684,
+    "title": "Redundant Connection",
+    "slug": "redundant-connection",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0684RedundantConnection.java",
+    "time": "O(n * alpha(n))",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/redundant-connection/"
+  },
+  {
+    "number": 127,
+    "title": "Word Ladder",
+    "slug": "word-ladder",
+    "difficulty": "Hard",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0127WordLadder.java",
+    "time": "O(n * L^2)",
+    "space": "O(n * L)",
+    "url": "https://leetcode.com/problems/word-ladder/"
+  },
+  {
+    "number": 743,
+    "title": "Network Delay Time",
+    "slug": "network-delay-time",
+    "difficulty": "Medium",
+    "pattern": "Advanced Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0743NetworkDelayTime.java",
+    "time": "O(E log V)",
+    "space": "O(V + E)",
+    "url": "https://leetcode.com/problems/network-delay-time/"
+  },
+  {
+    "number": 1584,
+    "title": "Min Cost to Connect All Points",
+    "slug": "min-cost-to-connect-all-points",
+    "difficulty": "Medium",
+    "pattern": "Advanced Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P1584MinCostToConnectAllPoints.java",
+    "time": "O(n^2)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+  },
+  {
+    "number": 778,
+    "title": "Swim in Rising Water",
+    "slug": "swim-in-rising-water",
+    "difficulty": "Hard",
+    "pattern": "Advanced Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0778SwimInWater.java",
+    "time": "O(n^2 log n)",
+    "space": "O(n^2)",
+    "url": "https://leetcode.com/problems/swim-in-rising-water/"
+  },
+  {
+    "number": 332,
+    "title": "Reconstruct Itinerary",
+    "slug": "reconstruct-itinerary",
+    "difficulty": "Hard",
+    "pattern": "Advanced Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0332ReconstructItinerary.java",
+    "time": "O(E log E)",
+    "space": "O(E)",
+    "url": "https://leetcode.com/problems/reconstruct-itinerary/"
+  },
+  {
+    "number": 787,
+    "title": "Cheapest Flights Within K Stops",
+    "slug": "cheapest-flights-within-k-stops",
+    "difficulty": "Medium",
+    "pattern": "Advanced Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0787CheapestFlightsWithinKStops.java",
+    "time": "O(k * E)",
+    "space": "O(V)",
+    "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+  },
+  {
+    "number": 746,
+    "title": "Min Cost Climbing Stairs",
+    "slug": "min-cost-climbing-stairs",
+    "difficulty": "Easy",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0746MinCostClimbingStairs.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
   }
 ]

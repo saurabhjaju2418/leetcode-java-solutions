@@ -37,8 +37,11 @@ because they give the best coverage per problem:
 1. ~~Remaining **Blind 75** problems~~ - **complete** as of batch 2.
 2. Remaining **NeetCode 150** problems - in progress in batches of 10
    (batch 3 added 567, 239, 4, 138, 287, 146, 25, 355, 695, 130;
-   110 total). Next: the rest of graphs / advanced graphs, 2-D dynamic
-   programming, greedy, intervals, math, and bit manipulation picks.
+   batch 4 added 994, 210, 684, 127, 743, 1584, 778, 332, 787, 746;
+   120 total). Graphs and advanced graphs from NeetCode 150 are done
+   (premium-only 271, 286, and 269 skipped). Next: remaining 1-D and
+   2-D dynamic programming, greedy, intervals, math, and bit
+   manipulation picks.
 3. Remaining **Top Interview 150** problems (adds math, geometry, and
    divide-and-conquer coverage).
 
