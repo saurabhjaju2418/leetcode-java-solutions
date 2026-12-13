@@ -1868,5 +1868,115 @@
     "time": "O(n)",
     "space": "O(n)",
     "url": "https://leetcode.com/problems/simplify-path/"
+  },
+  {
+    "number": 224,
+    "title": "Basic Calculator",
+    "slug": "basic-calculator",
+    "difficulty": "Hard",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0224BasicCalculator.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/basic-calculator/"
+  },
+  {
+    "number": 82,
+    "title": "Remove Duplicates from Sorted List II",
+    "slug": "remove-duplicates-from-sorted-list-ii",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0082RemoveDuplicatesFromSortedListII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/"
+  },
+  {
+    "number": 86,
+    "title": "Partition List",
+    "slug": "partition-list",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0086PartitionList.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/partition-list/"
+  },
+  {
+    "number": 92,
+    "title": "Reverse Linked List II",
+    "slug": "reverse-linked-list-ii",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0092ReverseLinkedListII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/reverse-linked-list-ii/"
+  },
+  {
+    "number": 61,
+    "title": "Rotate List",
+    "slug": "rotate-list",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0061RotateList.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/rotate-list/"
+  },
+  {
+    "number": 148,
+    "title": "Sort List",
+    "slug": "sort-list",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0148SortList.java",
+    "time": "O(n log n)",
+    "space": "O(log n)",
+    "url": "https://leetcode.com/problems/sort-list/"
+  },
+  {
+    "number": 101,
+    "title": "Symmetric Tree",
+    "slug": "symmetric-tree",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0101SymmetricTree.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/symmetric-tree/"
+  },
+  {
+    "number": 106,
+    "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0106ConstructBinaryTreeFromInorderAndPostorderTraversal.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/"
+  },
+  {
+    "number": 117,
+    "title": "Populating Next Right Pointers in Each Node II",
+    "slug": "populating-next-right-pointers-in-each-node-ii",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0117PopulatingNextRightPointersInEachNodeII.java",
+    "time": "O(n)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/"
+  },
+  {
+    "number": 114,
+    "title": "Flatten Binary Tree to Linked List",
+    "slug": "flatten-binary-tree-to-linked-list",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0114FlattenBinaryTreeToLinkedList.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
   }
 ]
