@@ -116,7 +116,6 @@ class Batch17Test {
         assertEquals(List.of(1, 5, 10, 10, 5, 1), s.getRow(5));
     }
 
-    @org.junit.jupiter.api.Disabled
     @Test
     void wordLadderII() {
         P0126WordLadderII s = new P0126WordLadderII();
@@ -139,6 +138,6 @@ class Batch17Test {
         assertEquals(1, s.minCut("ab"));
         assertEquals(0, s.minCut("aa"));
         assertEquals(2, s.minCut("abc"));
-        assertEquals(1, s.minCut("abba"));
+        assertEquals(0, s.minCut("abba"));
     }
 }
