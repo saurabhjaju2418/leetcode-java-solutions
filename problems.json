@@ -1428,5 +1428,115 @@
     "time": "O(n * m)",
     "space": "O(n * m)",
     "url": "https://leetcode.com/problems/regular-expression-matching/"
+  },
+  {
+    "number": 45,
+    "title": "Jump Game II",
+    "slug": "jump-game-ii",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0045JumpGameII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/jump-game-ii/"
+  },
+  {
+    "number": 134,
+    "title": "Gas Station",
+    "slug": "gas-station",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0134GasStation.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/gas-station/"
+  },
+  {
+    "number": 846,
+    "title": "Hand of Straights",
+    "slug": "hand-of-straights",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0846HandOfStraights.java",
+    "time": "O(n log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/hand-of-straights/"
+  },
+  {
+    "number": 1899,
+    "title": "Merge Triplets to Form Target Triplet",
+    "slug": "merge-triplets-to-form-target-triplet",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P1899MergeTripletsToFormTargetTriplet.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/"
+  },
+  {
+    "number": 763,
+    "title": "Partition Labels",
+    "slug": "partition-labels",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0763PartitionLabels.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/partition-labels/"
+  },
+  {
+    "number": 678,
+    "title": "Valid Parenthesis String",
+    "slug": "valid-parenthesis-string",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0678ValidParenthesisString.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/valid-parenthesis-string/"
+  },
+  {
+    "number": 1851,
+    "title": "Minimum Interval to Include Each Query",
+    "slug": "minimum-interval-to-include-each-query",
+    "difficulty": "Hard",
+    "pattern": "Intervals",
+    "file": "src/main/java/com/saurabhjaju/leetcode/intervals/P1851MinimumIntervalToIncludeEachQuery.java",
+    "time": "O((n + q) log n)",
+    "space": "O(n + q)",
+    "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/"
+  },
+  {
+    "number": 202,
+    "title": "Happy Number",
+    "slug": "happy-number",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0202HappyNumber.java",
+    "time": "O(log n) per step",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/happy-number/"
+  },
+  {
+    "number": 66,
+    "title": "Plus One",
+    "slug": "plus-one",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0066PlusOne.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/plus-one/"
+  },
+  {
+    "number": 50,
+    "title": "Pow(x, n)",
+    "slug": "powx-n",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0050PowXN.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/powx-n/"
   }
 ]

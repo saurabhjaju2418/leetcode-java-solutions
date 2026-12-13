@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=LeetCode%20in%20Java&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Original%20solutions%20by%20Saurabh%20Jaju&descAlignY=58&descSize=18" width="100%" alt="LeetCode in Java — original solutions by Saurabh Jaju"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=130+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 130 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=140+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 140 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
 
 <br/>
 
@@ -10,7 +10,7 @@
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 [![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml)
-![Solved](https://img.shields.io/badge/Solved-130-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-140-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
 ![Forks](https://img.shields.io/github/forks/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=java,maven,git,github,vscode&theme=dark" alt="Java, Maven, Git, GitHub, VS Code"/>
 
-### 🟢 24 Easy &nbsp;•&nbsp; 🟡 87 Medium &nbsp;•&nbsp; 🔴 19 Hard &nbsp;•&nbsp; 🧩 17 Patterns &nbsp;•&nbsp; ✅ Tests for all 130
+### 🟢 26 Easy &nbsp;•&nbsp; 🟡 94 Medium &nbsp;•&nbsp; 🔴 20 Hard &nbsp;•&nbsp; 🧩 18 Patterns &nbsp;•&nbsp; ✅ Tests for all 140
 
 </div>
 
@@ -30,7 +30,7 @@ record of problem-solving practice.
 ## What this repo is - and is not
 
 - **It is:** my own solutions, written from scratch, with explanations in my
-  own words, plus unit tests covering every solution in batches 1-5.
+  own words, plus unit tests covering every solution in batches 1-6.
 - **It is not:** a copy of LeetCode content. Problem statements, examples,
   and constraints are **not** reproduced here - each entry links to the
   problem on [leetcode.com](https://leetcode.com) by number and title only.
@@ -40,8 +40,8 @@ record of problem-solving practice.
 
 ## Progress
 
-**Batches 1-5: 130 problems solved** - 24 Easy, 87 Medium,
-19 Hard - covering the patterns below. Batch 2 completed the
+**Batches 1-6: 140 problems solved** - 26 Easy, 94 Medium,
+20 Hard - covering the patterns below. Batch 2 completed the
 **Blind 75** list and started on NeetCode 150. The plan to grow this toward
 full coverage in batches is in [docs/ROADMAP.md](docs/ROADMAP.md); the recipe
 for adding a new problem is in [docs/TEMPLATE.md](docs/TEMPLATE.md). A
@@ -62,11 +62,12 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | Advanced Graphs | 5 | █████░░░░░░░░░░ |
 | Dynamic Programming | 25 | ███████████████ |
 | Bit Manipulation | 5 | █████░░░░░░░░░░ |
-| Intervals | 3 | ███░░░░░░░░░░░░ |
-| Greedy | 1 | █░░░░░░░░░░░░░░ |
+| Intervals | 4 | ████░░░░░░░░░░░ |
+| Greedy | 7 | ███████░░░░░░░░ |
 | Matrix | 4 | ████░░░░░░░░░░░ |
 | Trie | 3 | ███░░░░░░░░░░░░ |
-| **Total** | **130** | **Blind 75 complete 🎉** |
+| Math & Geometry | 3 | ███░░░░░░░░░░░░ |
+| **Total** | **140** | **Blind 75 complete 🎉** |
 
 ## Index
 
@@ -255,19 +256,26 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Bit Manipulation | [P0268MissingNumber.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0268MissingNumber.java) | O(n) | O(1) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | Bit Manipulation | [P0190ReverseBits.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0190ReverseBits.java) | O(1) | O(1) |
 
-### Intervals (3)
+### Intervals (4)
 
 | # | Problem | Difficulty | Pattern | Solution | Time | Space |
 |---|---------|------------|---------|----------|------|-------|
 | 57 | [Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | Intervals | [P0057InsertInterval.java](src/main/java/com/saurabhjaju/leetcode/intervals/P0057InsertInterval.java) | O(n) | O(n) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | Intervals | [P0056MergeIntervals.java](src/main/java/com/saurabhjaju/leetcode/intervals/P0056MergeIntervals.java) | O(n log n) | O(n) |
 | 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | Intervals | [P0435NonOverlappingIntervals.java](src/main/java/com/saurabhjaju/leetcode/intervals/P0435NonOverlappingIntervals.java) | O(n log n) | O(1) |
+| 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard | Intervals | [P1851MinimumIntervalToIncludeEachQuery.java](src/main/java/com/saurabhjaju/leetcode/intervals/P1851MinimumIntervalToIncludeEachQuery.java) | O((n + q) log n) | O(n + q) |
 
-### Greedy (1)
+### Greedy (7)
 
 | # | Problem | Difficulty | Pattern | Solution | Time | Space |
 |---|---------|------------|---------|----------|------|-------|
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | Greedy | [P0055JumpGame.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0055JumpGame.java) | O(n) | O(1) |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Greedy | [P0045JumpGameII.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0045JumpGameII.java) | O(n) | O(1) |
+| 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | Greedy | [P0134GasStation.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0134GasStation.java) | O(n) | O(1) |
+| 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | Greedy | [P0846HandOfStraights.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0846HandOfStraights.java) | O(n log n) | O(n) |
+| 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | Greedy | [P1899MergeTripletsToFormTargetTriplet.java](src/main/java/com/saurabhjaju/leetcode/greedy/P1899MergeTripletsToFormTargetTriplet.java) | O(n) | O(1) |
+| 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | Greedy | [P0763PartitionLabels.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0763PartitionLabels.java) | O(n) | O(1) |
+| 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | Greedy | [P0678ValidParenthesisString.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0678ValidParenthesisString.java) | O(n) | O(1) |
 
 ### Matrix (4)
 
@@ -286,6 +294,14 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | Trie | [P0211DesignAddAndSearchWordsDataStructure.java](src/main/java/com/saurabhjaju/leetcode/trie/P0211DesignAddAndSearchWordsDataStructure.java) | O(L) add, O(26^dots) search worst case | O(total characters) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | Trie | [P0212WordSearchII.java](src/main/java/com/saurabhjaju/leetcode/trie/P0212WordSearchII.java) | O(m * n * 4^L) | O(total characters) |
 
+### Math & Geometry (3)
+
+| # | Problem | Difficulty | Pattern | Solution | Time | Space |
+|---|---------|------------|---------|----------|------|-------|
+| 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Math & Geometry | [P0202HappyNumber.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0202HappyNumber.java) | O(log n) per step | O(1) |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Math & Geometry | [P0066PlusOne.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0066PlusOne.java) | O(n) | O(n) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | Math & Geometry | [P0050PowXN.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0050PowXN.java) | O(log n) | O(1) |
+
 ## Running the tests
 
 Requirements: JDK 21 and Maven 3.9+.
@@ -294,8 +310,8 @@ Requirements: JDK 21 and Maven 3.9+.
 mvn -B test
 ```
 
-Tests live in `src/test/java` (13 test classes, 118 test methods) and cover
-all 130 solutions from batches 1 to 5, including edge cases such as empty
+Tests live in `src/test/java` (14 test classes, 128 test methods) and cover
+all 140 solutions from batches 1 to 6, including edge cases such as empty
 inputs, duplicates, and unreachable targets. CI runs the same command on every push and pull request
 (see `.github/workflows/ci.yml`).
 
@@ -320,6 +336,7 @@ src/main/java/com/saurabhjaju/leetcode/
   greedy/              Greedy
   matrix/              Matrix
   trie/                Trie
+  mathgeometry/        Math & Geometry
   model/               Shared ListNode / TreeNode / Node definitions
 src/test/java/         JUnit 5 tests
 docs/                  Roadmap and contribution template
