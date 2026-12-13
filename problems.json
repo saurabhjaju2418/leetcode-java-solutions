@@ -1758,5 +1758,115 @@
     "time": "O(n + m)",
     "space": "O(m)",
     "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"
+  },
+  {
+    "number": 392,
+    "title": "Is Subsequence",
+    "slug": "is-subsequence",
+    "difficulty": "Easy",
+    "pattern": "Two Pointers",
+    "file": "src/main/java/com/saurabhjaju/leetcode/twopointers/P0392IsSubsequence.java",
+    "time": "O(n + m)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/is-subsequence/"
+  },
+  {
+    "number": 209,
+    "title": "Minimum Size Subarray Sum",
+    "slug": "minimum-size-subarray-sum",
+    "difficulty": "Medium",
+    "pattern": "Sliding Window",
+    "file": "src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0209MinimumSizeSubarraySum.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+  },
+  {
+    "number": 30,
+    "title": "Substring with Concatenation of All Words",
+    "slug": "substring-with-concatenation-of-all-words",
+    "difficulty": "Hard",
+    "pattern": "Sliding Window",
+    "file": "src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0030SubstringWithConcatenationOfAllWords.java",
+    "time": "O(n * w)",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/"
+  },
+  {
+    "number": 289,
+    "title": "Game of Life",
+    "slug": "game-of-life",
+    "difficulty": "Medium",
+    "pattern": "Matrix",
+    "file": "src/main/java/com/saurabhjaju/leetcode/matrix/P0289GameOfLife.java",
+    "time": "O(m * n)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/game-of-life/"
+  },
+  {
+    "number": 383,
+    "title": "Ransom Note",
+    "slug": "ransom-note",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0383RansomNote.java",
+    "time": "O(n + m)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/ransom-note/"
+  },
+  {
+    "number": 205,
+    "title": "Isomorphic Strings",
+    "slug": "isomorphic-strings",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0205IsomorphicStrings.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/isomorphic-strings/"
+  },
+  {
+    "number": 290,
+    "title": "Word Pattern",
+    "slug": "word-pattern",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0290WordPattern.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/word-pattern/"
+  },
+  {
+    "number": 228,
+    "title": "Summary Ranges",
+    "slug": "summary-ranges",
+    "difficulty": "Easy",
+    "pattern": "Intervals",
+    "file": "src/main/java/com/saurabhjaju/leetcode/intervals/P0228SummaryRanges.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/summary-ranges/"
+  },
+  {
+    "number": 452,
+    "title": "Minimum Number of Arrows to Burst Balloons",
+    "slug": "minimum-number-of-arrows-to-burst-balloons",
+    "difficulty": "Medium",
+    "pattern": "Intervals",
+    "file": "src/main/java/com/saurabhjaju/leetcode/intervals/P0452MinimumNumberOfArrowsToBurstBalloons.java",
+    "time": "O(n log n)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/"
+  },
+  {
+    "number": 71,
+    "title": "Simplify Path",
+    "slug": "simplify-path",
+    "difficulty": "Medium",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0071SimplifyPath.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/simplify-path/"
   }
 ]
