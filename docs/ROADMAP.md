@@ -72,7 +72,10 @@ because they give the best coverage per problem:
    280 total;
    batch 21 added 234, 237, 240, 241, 257, 258, 260, 263, 264, 273
    (premium-only 243-256, 259, 261, 262, 265-267, 269-272 skipped);
-   290 total). Graphs, advanced graphs, dynamic programming, and greedy
+   290 total;
+   batch 22 added 275, 278, 279, 282, 283, 284, 292, 299, 301, 303
+   (premium-only 276, 277, 280, 281, 285, 286, 288, 291, 293, 294,
+   296, 298, 302 skipped); 300 total). Graphs, advanced graphs, dynamic programming, and greedy
    from NeetCode 150 are done (premium-only 271, 286, 269, 252, and 253
    skipped). Next: continue the ascending-number sweep of remaining free algorithm problems, skipping premium-locked numbers.
 3. Remaining **Top Interview 150** problems (adds math, geometry, and
