@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=LeetCode%20in%20Java&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Original%20solutions%20by%20Saurabh%20Jaju&descAlignY=58&descSize=18" width="100%" alt="LeetCode in Java — original solutions by Saurabh Jaju"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=120+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 110 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=130+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 130 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
 
 <br/>
 
@@ -10,7 +10,7 @@
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 [![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml)
-![Solved](https://img.shields.io/badge/Solved-120-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-130-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
 ![Forks](https://img.shields.io/github/forks/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=java,maven,git,github,vscode&theme=dark" alt="Java, Maven, Git, GitHub, VS Code"/>
 
-### 🟢 24 Easy &nbsp;•&nbsp; 🟡 81 Medium &nbsp;•&nbsp; 🔴 15 Hard &nbsp;•&nbsp; 🧩 17 Patterns &nbsp;•&nbsp; ✅ Tests for all 120
+### 🟢 24 Easy &nbsp;•&nbsp; 🟡 87 Medium &nbsp;•&nbsp; 🔴 19 Hard &nbsp;•&nbsp; 🧩 17 Patterns &nbsp;•&nbsp; ✅ Tests for all 130
 
 </div>
 
@@ -30,7 +30,7 @@ record of problem-solving practice.
 ## What this repo is - and is not
 
 - **It is:** my own solutions, written from scratch, with explanations in my
-  own words, plus unit tests covering every solution in batches 1-4.
+  own words, plus unit tests covering every solution in batches 1-5.
 - **It is not:** a copy of LeetCode content. Problem statements, examples,
   and constraints are **not** reproduced here - each entry links to the
   problem on [leetcode.com](https://leetcode.com) by number and title only.
@@ -40,8 +40,8 @@ record of problem-solving practice.
 
 ## Progress
 
-**Batches 1-4: 120 problems solved** - 24 Easy, 81 Medium,
-15 Hard - covering the patterns below. Batch 2 completed the
+**Batches 1-5: 130 problems solved** - 24 Easy, 87 Medium,
+19 Hard - covering the patterns below. Batch 2 completed the
 **Blind 75** list and started on NeetCode 150. The plan to grow this toward
 full coverage in batches is in [docs/ROADMAP.md](docs/ROADMAP.md); the recipe
 for adding a new problem is in [docs/TEMPLATE.md](docs/TEMPLATE.md). A
@@ -60,13 +60,13 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | Backtracking | 9 | █████████░░░░░░ |
 | Graphs | 10 | ██████████░░░░░ |
 | Advanced Graphs | 5 | █████░░░░░░░░░░ |
-| Dynamic Programming | 15 | ███████████████ |
+| Dynamic Programming | 25 | ███████████████ |
 | Bit Manipulation | 5 | █████░░░░░░░░░░ |
 | Intervals | 3 | ███░░░░░░░░░░░░ |
 | Greedy | 1 | █░░░░░░░░░░░░░░ |
 | Matrix | 4 | ████░░░░░░░░░░░ |
 | Trie | 3 | ███░░░░░░░░░░░░ |
-| **Total** | **120** | **Blind 75 complete 🎉** |
+| **Total** | **130** | **Blind 75 complete 🎉** |
 
 ## Index
 
@@ -215,7 +215,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 332 | [Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) | Hard | Advanced Graphs | [P0332ReconstructItinerary.java](src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0332ReconstructItinerary.java) | O(E log E) | O(E) |
 | 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | Advanced Graphs | [P0787CheapestFlightsWithinKStops.java](src/main/java/com/saurabhjaju/leetcode/advancedgraphs/P0787CheapestFlightsWithinKStops.java) | O(k * E) | O(V) |
 
-### Dynamic Programming (15)
+### Dynamic Programming (25)
 
 | # | Problem | Difficulty | Pattern | Solution | Time | Space |
 |---|---------|------------|---------|----------|------|-------|
@@ -234,6 +234,16 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Dynamic Programming | [P0005LongestPalindromicSubstring.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0005LongestPalindromicSubstring.java) | O(n^2) | O(1) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | Medium | Dynamic Programming | [P0647PalindromicSubstrings.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0647PalindromicSubstrings.java) | O(n^2) | O(1) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | Dynamic Programming | [P0746MinCostClimbingStairs.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0746MinCostClimbingStairs.java) | O(n) | O(1) |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | Dynamic Programming | [P0416PartitionEqualSubsetSum.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0416PartitionEqualSubsetSum.java) | O(n * sum) | O(sum) |
+| 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | Dynamic Programming | [P0309BestTimeToBuyAndSellStockWithCooldown.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0309BestTimeToBuyAndSellStockWithCooldown.java) | O(n) | O(1) |
+| 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | Dynamic Programming | [P0518CoinChangeII.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0518CoinChangeII.java) | O(amount * coins) | O(amount) |
+| 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | Dynamic Programming | [P0494TargetSum.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0494TargetSum.java) | O(n * sum) | O(sum) |
+| 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | Dynamic Programming | [P0097InterleavingString.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0097InterleavingString.java) | O(n * m) | O(m) |
+| 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | Dynamic Programming | [P0329LongestIncreasingPathInAMatrix.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0329LongestIncreasingPathInAMatrix.java) | O(m * n) | O(m * n) |
+| 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | Dynamic Programming | [P0115DistinctSubsequences.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0115DistinctSubsequences.java) | O(n * m) | O(m) |
+| 72 | [Edit Distance](https://leetcode.com/problems/edit-distance/) | Medium | Dynamic Programming | [P0072EditDistance.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0072EditDistance.java) | O(n * m) | O(m) |
+| 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Dynamic Programming | [P0312BurstBalloons.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0312BurstBalloons.java) | O(n^3) | O(n^2) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Dynamic Programming | [P0010RegularExpressionMatching.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0010RegularExpressionMatching.java) | O(n * m) | O(n * m) |
 
 ### Bit Manipulation (5)
 
@@ -284,8 +294,8 @@ Requirements: JDK 21 and Maven 3.9+.
 mvn -B test
 ```
 
-Tests live in `src/test/java` (12 test classes, 108 test methods) and cover
-all 120 solutions from batches 1 to 4, including edge cases such as empty
+Tests live in `src/test/java` (13 test classes, 118 test methods) and cover
+all 130 solutions from batches 1 to 5, including edge cases such as empty
 inputs, duplicates, and unreachable targets. CI runs the same command on every push and pull request
 (see `.github/workflows/ci.yml`).
 

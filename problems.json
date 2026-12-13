@@ -1318,5 +1318,115 @@
     "time": "O(n)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+  },
+  {
+    "number": 416,
+    "title": "Partition Equal Subset Sum",
+    "slug": "partition-equal-subset-sum",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0416PartitionEqualSubsetSum.java",
+    "time": "O(n * sum)",
+    "space": "O(sum)",
+    "url": "https://leetcode.com/problems/partition-equal-subset-sum/"
+  },
+  {
+    "number": 309,
+    "title": "Best Time to Buy and Sell Stock with Cooldown",
+    "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0309BestTimeToBuyAndSellStockWithCooldown.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"
+  },
+  {
+    "number": 518,
+    "title": "Coin Change II",
+    "slug": "coin-change-ii",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0518CoinChangeII.java",
+    "time": "O(amount * coins)",
+    "space": "O(amount)",
+    "url": "https://leetcode.com/problems/coin-change-ii/"
+  },
+  {
+    "number": 494,
+    "title": "Target Sum",
+    "slug": "target-sum",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0494TargetSum.java",
+    "time": "O(n * sum)",
+    "space": "O(sum)",
+    "url": "https://leetcode.com/problems/target-sum/"
+  },
+  {
+    "number": 97,
+    "title": "Interleaving String",
+    "slug": "interleaving-string",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0097InterleavingString.java",
+    "time": "O(n * m)",
+    "space": "O(m)",
+    "url": "https://leetcode.com/problems/interleaving-string/"
+  },
+  {
+    "number": 329,
+    "title": "Longest Increasing Path in a Matrix",
+    "slug": "longest-increasing-path-in-a-matrix",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0329LongestIncreasingPathInAMatrix.java",
+    "time": "O(m * n)",
+    "space": "O(m * n)",
+    "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/"
+  },
+  {
+    "number": 115,
+    "title": "Distinct Subsequences",
+    "slug": "distinct-subsequences",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0115DistinctSubsequences.java",
+    "time": "O(n * m)",
+    "space": "O(m)",
+    "url": "https://leetcode.com/problems/distinct-subsequences/"
+  },
+  {
+    "number": 72,
+    "title": "Edit Distance",
+    "slug": "edit-distance",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0072EditDistance.java",
+    "time": "O(n * m)",
+    "space": "O(m)",
+    "url": "https://leetcode.com/problems/edit-distance/"
+  },
+  {
+    "number": 312,
+    "title": "Burst Balloons",
+    "slug": "burst-balloons",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0312BurstBalloons.java",
+    "time": "O(n^3)",
+    "space": "O(n^2)",
+    "url": "https://leetcode.com/problems/burst-balloons/"
+  },
+  {
+    "number": 10,
+    "title": "Regular Expression Matching",
+    "slug": "regular-expression-matching",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0010RegularExpressionMatching.java",
+    "time": "O(n * m)",
+    "space": "O(n * m)",
+    "url": "https://leetcode.com/problems/regular-expression-matching/"
   }
 ]
