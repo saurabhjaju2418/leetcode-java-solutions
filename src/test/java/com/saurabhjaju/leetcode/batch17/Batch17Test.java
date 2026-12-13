@@ -78,7 +78,6 @@ class Batch17Test {
         assertEquals(List.of(List.of(1)), s.levelOrderBottom(new TreeNode(1)));
     }
 
-    @org.junit.jupiter.api.Disabled
     @Test
     void convertSortedListToBst() {
         P0109ConvertSortedListToBinarySearchTree s =
@@ -94,7 +93,6 @@ class Batch17Test {
         assertNull(s.sortedListToBST(null));
     }
 
-    @org.junit.jupiter.api.Disabled
     @Test
     void pathSumII() {
         P0113PathSumII s = new P0113PathSumII();
@@ -109,7 +107,6 @@ class Batch17Test {
         assertEquals(List.of(), s.pathSum(null, 0));
     }
 
-    @org.junit.jupiter.api.Disabled
     @Test
     void pascalsTriangleII() {
         P0119PascalsTriangleII s = new P0119PascalsTriangleII();
