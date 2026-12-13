@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=LeetCode%20in%20Java&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Original%20solutions%20by%20Saurabh%20Jaju&descAlignY=58&descSize=18" width="100%" alt="LeetCode in Java — original solutions by Saurabh Jaju"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=300+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 300 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF4&center=true&vCenter=true&width=720&lines=310+problems+solved+and+counting...;Arrays+%E2%80%A2+Two+Pointers+%E2%80%A2+Sliding+Window;Trees+%E2%80%A2+Graphs+%E2%80%A2+Dynamic+Programming;Every+solution+explained+%2B+complexity+%2B+tests;Java+21+%7C+Maven+%7C+JUnit+5+%7C+CI" alt="Typing animation: 310 problems solved and counting, patterns covered, Java 21 Maven JUnit CI"/></a>
 
 <br/>
 
@@ -10,7 +10,7 @@
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 [![CI](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml)
-![Solved](https://img.shields.io/badge/Solved-300-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
+![Solved](https://img.shields.io/badge/Solved-310-brightgreen?style=for-the-badge&logo=leetcode&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
 ![Forks](https://img.shields.io/github/forks/saurabhjaju2418/leetcode-java-solutions?style=for-the-badge&logo=github)
@@ -18,7 +18,7 @@
 
 <img src="https://skillicons.dev/icons?i=java,maven,git,github,vscode&theme=dark" alt="Java, Maven, Git, GitHub, VS Code"/>
 
-### 🟢 73 Easy &nbsp;•&nbsp; 🟡 178 Medium &nbsp;•&nbsp; 🔴 49 Hard &nbsp;•&nbsp; 🧩 18 Patterns &nbsp;•&nbsp; ✅ Tests for all 300
+### 🟢 73 Easy &nbsp;•&nbsp; 🟡 186 Medium &nbsp;•&nbsp; 🔴 51 Hard &nbsp;•&nbsp; 🧩 18 Patterns &nbsp;•&nbsp; ✅ Tests for all 310
 
 </div>
 
@@ -30,7 +30,7 @@ record of problem-solving practice.
 ## What this repo is - and is not
 
 - **It is:** my own solutions, written from scratch, with explanations in my
-  own words, plus unit tests covering every solution in batches 1-22.
+  own words, plus unit tests covering every solution in batches 1-23.
 - **It is not:** a copy of LeetCode content. Problem statements, examples,
   and constraints are **not** reproduced here - each entry links to the
   problem on [leetcode.com](https://leetcode.com) by number and title only.
@@ -40,8 +40,8 @@ record of problem-solving practice.
 
 ## Progress
 
-**Batches 1-22: 300 problems solved** - 73 Easy, 178 Medium,
-49 Hard - covering the patterns below. Batch 2 completed the
+**Batches 1-23: 310 problems solved** - 73 Easy, 186 Medium,
+51 Hard - covering the patterns below. Batch 2 completed the
 **Blind 75** list and started on NeetCode 150.
 
 > **What is Blind 75?** A famous list of 75 LeetCode problems covering the
@@ -57,30 +57,30 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 
 | Pattern | Solved | Progress |
 |---------|-------:|----------|
-| Arrays & Hashing | 37 | ███████████████ |
+| Arrays & Hashing | 39 | ███████████████ |
 | Two Pointers | 10 | █████████░░░░░░ |
 | Sliding Window | 10 | ████████░░░░░░░ |
-| Stack | 14 | ██████████░░░░░ |
+| Stack | 16 | ██████████░░░░░ |
 | Binary Search | 16 | ███████████░░░░ |
 | Linked List | 24 | ███████████████ |
 | Trees | 39 | ███████████████ |
-| Heap / Priority Queue | 10 | █████████░░░░░░ |
-| Backtracking | 17 | █████████████░░ |
-| Graphs | 14 | █████████████░░ |
+| Heap / Priority Queue | 11 | █████████░░░░░░ |
+| Backtracking | 18 | █████████████░░ |
+| Graphs | 15 | █████████████░░ |
 | Advanced Graphs | 5 | █████░░░░░░░░░░ |
 | Dynamic Programming | 42 | ███████████████ |
-| Bit Manipulation | 12 | █████████░░░░░░ |
+| Bit Manipulation | 13 | █████████░░░░░░ |
 | Intervals | 7 | ██████░░░░░░░░░ |
 | Greedy | 10 | █████████░░░░░░ |
-| Matrix | 7 | ███████░░░░░░░░ |
+| Matrix | 8 | ███████░░░░░░░░ |
 | Trie | 3 | ███░░░░░░░░░░░░ |
-| Math & Geometry | 23 | ██████████░░░░░ |
-| **Total** | **300** | **Blind 75 complete 🎉** |
+| Math & Geometry | 24 | ██████████░░░░░ |
+| **Total** | **310** | **Blind 75 complete 🎉** |
 
 ## Index
 
 
-### Arrays & Hashing (37)
+### Arrays & Hashing (39)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -121,6 +121,8 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | [P0229MajorityElementII.java](src/main/java/com/saurabhjaju/leetcode/arrays/P0229MajorityElementII.java) | O(n) | O(1) |
 | 299 | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | Medium | [P0299BullsAndCows.java](src/main/java/com/saurabhjaju/leetcode/arrays/P0299BullsAndCows.java) | O(n) | O(1) |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | [P0303RangeSumQueryImmutable.java](src/main/java/com/saurabhjaju/leetcode/arrays/P0303RangeSumQueryImmutable.java) | O(1) per query | O(n) |
+| 307 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | Medium | [P0307RangeSumQueryMutable.java](src/main/java/com/saurabhjaju/leetcode/arrays/P0307RangeSumQueryMutable.java) | O(log n) per operation | O(n) |
+| 315 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | Hard | [P0315CountOfSmallerNumbersAfterSelf.java](src/main/java/com/saurabhjaju/leetcode/arrays/P0315CountOfSmallerNumbersAfterSelf.java) | O(n log n) | O(n) |
 
 ### Two Pointers (10)
 
@@ -152,7 +154,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 187 | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | Medium | [P0187RepeatedDnaSequences.java](src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0187RepeatedDnaSequences.java) | O(n) | O(n) |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard | [P0220ContainsDuplicateIII.java](src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0220ContainsDuplicateIII.java) | O(n log k) | O(k) |
 
-### Stack (14)
+### Stack (16)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -170,6 +172,8 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | [P0225ImplementStackUsingQueues.java](src/main/java/com/saurabhjaju/leetcode/stack/P0225ImplementStackUsingQueues.java) | O(n) push, O(1) pop/top | O(n) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | [P0232ImplementQueueUsingStacks.java](src/main/java/com/saurabhjaju/leetcode/stack/P0232ImplementQueueUsingStacks.java) | O(1) amortised | O(n) |
 | 284 | [Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | Medium | [P0284PeekingIterator.java](src/main/java/com/saurabhjaju/leetcode/stack/P0284PeekingIterator.java) | O(1) amortized per operation | O(1) |
+| 316 | [Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/) | Medium | [P0316RemoveDuplicateLetters.java](src/main/java/com/saurabhjaju/leetcode/stack/P0316RemoveDuplicateLetters.java) | O(n) | O(1) |
+| 321 | [Create Maximum Number](https://leetcode.com/problems/create-maximum-number/) | Hard | [P0321CreateMaximumNumber.java](src/main/java/com/saurabhjaju/leetcode/stack/P0321CreateMaximumNumber.java) | O(k * (m + n)) | O(m + n) |
 
 ### Binary Search (16)
 
@@ -265,7 +269,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | Easy | [P0145BinaryTreePostorderTraversal.java](src/main/java/com/saurabhjaju/leetcode/trees/P0145BinaryTreePostorderTraversal.java) | O(n) | O(h) |
 | 257 | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | Easy | [P0257BinaryTreePaths.java](src/main/java/com/saurabhjaju/leetcode/trees/P0257BinaryTreePaths.java) | O(n * h) | O(h) |
 
-### Heap / Priority Queue (10)
+### Heap / Priority Queue (11)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -279,8 +283,9 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 373 | [Find K Pairs with Smallest Sums](https://leetcode.com/problems/find-k-pairs-with-smallest-sums/) | Medium | [P0373FindKPairsWithSmallestSums.java](src/main/java/com/saurabhjaju/leetcode/heap/P0373FindKPairsWithSmallestSums.java) | O(k log k) | O(k) |
 | 502 | [IPO](https://leetcode.com/problems/ipo/) | Hard | [P0502IPO.java](src/main/java/com/saurabhjaju/leetcode/heap/P0502IPO.java) | O(n log n) | O(n) |
 | 264 | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | Medium | [P0264UglyNumberII.java](src/main/java/com/saurabhjaju/leetcode/heap/P0264UglyNumberII.java) | O(n log n) | O(n) |
+| 313 | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/) | Medium | [P0313SuperUglyNumber.java](src/main/java/com/saurabhjaju/leetcode/heap/P0313SuperUglyNumber.java) | O(n * k) | O(n) |
 
-### Backtracking (17)
+### Backtracking (18)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -301,8 +306,9 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | Medium | [P0216CombinationSumIII.java](src/main/java/com/saurabhjaju/leetcode/backtracking/P0216CombinationSumIII.java) | O(C(9, k)) | O(k) |
 | 282 | [Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | Hard | [P0282ExpressionAddOperators.java](src/main/java/com/saurabhjaju/leetcode/backtracking/P0282ExpressionAddOperators.java) | O(n * 4^n) | O(n) |
 | 301 | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard | [P0301RemoveInvalidParentheses.java](src/main/java/com/saurabhjaju/leetcode/backtracking/P0301RemoveInvalidParentheses.java) | O(n * 2^n) | O(n * 2^n) |
+| 306 | [Additive Number](https://leetcode.com/problems/additive-number/) | Medium | [P0306AdditiveNumber.java](src/main/java/com/saurabhjaju/leetcode/backtracking/P0306AdditiveNumber.java) | O(n^3) | O(n) |
 
-### Graphs (14)
+### Graphs (15)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -320,6 +326,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 909 | [Snakes and Ladders](https://leetcode.com/problems/snakes-and-ladders/) | Medium | [P0909SnakesAndLadders.java](src/main/java/com/saurabhjaju/leetcode/graphs/P0909SnakesAndLadders.java) | O(n^2) | O(n^2) |
 | 433 | [Minimum Genetic Mutation](https://leetcode.com/problems/minimum-genetic-mutation/) | Medium | [P0433MinimumGeneticMutation.java](src/main/java/com/saurabhjaju/leetcode/graphs/P0433MinimumGeneticMutation.java) | O(b * L) | O(b) |
 | 126 | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | Hard | [P0126WordLadderII.java](src/main/java/com/saurabhjaju/leetcode/graphs/P0126WordLadderII.java) | O(n * L^2) | O(n * L) |
+| 310 | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | Medium | [P0310MinimumHeightTrees.java](src/main/java/com/saurabhjaju/leetcode/graphs/P0310MinimumHeightTrees.java) | O(n) | O(n) |
 
 ### Advanced Graphs (5)
 
@@ -378,7 +385,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 241 | [Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | [P0241DifferentWaysToAddParentheses.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0241DifferentWaysToAddParentheses.java) | O(Catalan(n)) | O(Catalan(n)) |
 | 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Medium | [P0279PerfectSquares.java](src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0279PerfectSquares.java) | O(n * sqrt(n)) | O(n) |
 
-### Bit Manipulation (12)
+### Bit Manipulation (13)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -394,6 +401,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | Medium | [P0201BitwiseAndOfNumbersRange.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0201BitwiseAndOfNumbersRange.java) | O(log n) | O(1) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | [P0231PowerOfTwo.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0231PowerOfTwo.java) | O(1) | O(1) |
 | 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | Medium | [P0260SingleNumberIII.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0260SingleNumberIII.java) | O(n) | O(1) |
+| 318 | [Maximum Product of Word Lengths](https://leetcode.com/problems/maximum-product-of-word-lengths/) | Medium | [P0318MaximumProductOfWordLengths.java](src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0318MaximumProductOfWordLengths.java) | O(n^2 + total length) | O(n) |
 
 ### Intervals (7)
 
@@ -422,7 +430,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Medium | [P0122BestTimeToBuyAndSellStockII.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0122BestTimeToBuyAndSellStockII.java) | O(n) | O(1) |
 | 179 | [Largest Number](https://leetcode.com/problems/largest-number/) | Medium | [P0179LargestNumber.java](src/main/java/com/saurabhjaju/leetcode/greedy/P0179LargestNumber.java) | O(n log n * k) | O(n * k) |
 
-### Matrix (7)
+### Matrix (8)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -433,6 +441,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 289 | [Game of Life](https://leetcode.com/problems/game-of-life/) | Medium | [P0289GameOfLife.java](src/main/java/com/saurabhjaju/leetcode/matrix/P0289GameOfLife.java) | O(m * n) | O(1) extra |
 | 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/) | Medium | [P0427ConstructQuadTree.java](src/main/java/com/saurabhjaju/leetcode/matrix/P0427ConstructQuadTree.java) | O(n^2) | O(n^2) |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | [P0059SpiralMatrixII.java](src/main/java/com/saurabhjaju/leetcode/matrix/P0059SpiralMatrixII.java) | O(n^2) | O(1) extra |
+| 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | [P0304RangeSumQuery2DImmutable.java](src/main/java/com/saurabhjaju/leetcode/matrix/P0304RangeSumQuery2DImmutable.java) | O(1) per query | O(m * n) |
 
 ### Trie (3)
 
@@ -442,7 +451,7 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | [P0211DesignAddAndSearchWordsDataStructure.java](src/main/java/com/saurabhjaju/leetcode/trie/P0211DesignAddAndSearchWordsDataStructure.java) | O(L) add, O(26^dots) search worst case | O(total characters) |
 | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | [P0212WordSearchII.java](src/main/java/com/saurabhjaju/leetcode/trie/P0212WordSearchII.java) | O(m * n * 4^L) | O(total characters) |
 
-### Math & Geometry (23)
+### Math & Geometry (24)
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---------|------------|----------|------|-------|
@@ -468,6 +477,8 @@ machine-readable index of every solution lives in [problems.json](problems.json)
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | [P0263UglyNumber.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0263UglyNumber.java) | O(log n) | O(1) |
 | 273 | [Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | Hard | [P0273IntegerToEnglishWords.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0273IntegerToEnglishWords.java) | O(1) | O(1) |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | [P0292NimGame.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0292NimGame.java) | O(1) | O(1) |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [P0319BulbSwitcher.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0319BulbSwitcher.java) | O(1) | O(1) |
+| 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | [P0060PermutationSequence.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0060PermutationSequence.java) | O(n^2) | O(n) |
 
 ## Running the tests
 
@@ -477,8 +488,8 @@ Requirements: JDK 21 and Maven 3.9+.
 mvn -B test
 ```
 
-Tests live in `src/test/java` (30 test classes, 288 test methods) and cover
-all 300 solutions from batches 1 to 22, including edge cases such as empty
+Tests live in `src/test/java` (31 test classes, 298 test methods) and cover
+all 310 solutions from batches 1 to 23, including edge cases such as empty
 inputs, duplicates, and unreachable targets. CI runs the same command on every push and pull request
 (see `.github/workflows/ci.yml`).
 
@@ -549,4 +560,3 @@ explanations in this repository only; it does not cover LeetCode problem
 statements, which are not included here.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt=""/>
-| 60 | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | Hard | [P0060PermutationSequence.java](src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0060PermutationSequence.java) | O(n^2) | O(n) |

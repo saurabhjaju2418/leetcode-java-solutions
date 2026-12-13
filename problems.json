@@ -3298,5 +3298,115 @@
     "time": "O(1) per query",
     "space": "O(n)",
     "url": "https://leetcode.com/problems/range-sum-query-immutable/"
+  },
+  {
+    "number": 304,
+    "title": "Range Sum Query 2D - Immutable",
+    "slug": "range-sum-query-2d-immutable",
+    "difficulty": "Medium",
+    "pattern": "Matrix",
+    "file": "src/main/java/com/saurabhjaju/leetcode/matrix/P0304RangeSumQuery2DImmutable.java",
+    "time": "O(1) per query",
+    "space": "O(m * n)",
+    "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/"
+  },
+  {
+    "number": 306,
+    "title": "Additive Number",
+    "slug": "additive-number",
+    "difficulty": "Medium",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0306AdditiveNumber.java",
+    "time": "O(n^3)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/additive-number/"
+  },
+  {
+    "number": 307,
+    "title": "Range Sum Query - Mutable",
+    "slug": "range-sum-query-mutable",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0307RangeSumQueryMutable.java",
+    "time": "O(log n) per operation",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/range-sum-query-mutable/"
+  },
+  {
+    "number": 310,
+    "title": "Minimum Height Trees",
+    "slug": "minimum-height-trees",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0310MinimumHeightTrees.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/minimum-height-trees/"
+  },
+  {
+    "number": 313,
+    "title": "Super Ugly Number",
+    "slug": "super-ugly-number",
+    "difficulty": "Medium",
+    "pattern": "Heap / Priority Queue",
+    "file": "src/main/java/com/saurabhjaju/leetcode/heap/P0313SuperUglyNumber.java",
+    "time": "O(n * k)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/super-ugly-number/"
+  },
+  {
+    "number": 315,
+    "title": "Count of Smaller Numbers After Self",
+    "slug": "count-of-smaller-numbers-after-self",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0315CountOfSmallerNumbersAfterSelf.java",
+    "time": "O(n log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/"
+  },
+  {
+    "number": 316,
+    "title": "Remove Duplicate Letters",
+    "slug": "remove-duplicate-letters",
+    "difficulty": "Medium",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0316RemoveDuplicateLetters.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-duplicate-letters/"
+  },
+  {
+    "number": 318,
+    "title": "Maximum Product of Word Lengths",
+    "slug": "maximum-product-of-word-lengths",
+    "difficulty": "Medium",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0318MaximumProductOfWordLengths.java",
+    "time": "O(n^2 + total length)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/maximum-product-of-word-lengths/"
+  },
+  {
+    "number": 319,
+    "title": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0319BulbSwitcher.java",
+    "time": "O(1)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/bulb-switcher/"
+  },
+  {
+    "number": 321,
+    "title": "Create Maximum Number",
+    "slug": "create-maximum-number",
+    "difficulty": "Hard",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0321CreateMaximumNumber.java",
+    "time": "O(k * (m + n))",
+    "space": "O(m + n)",
+    "url": "https://leetcode.com/problems/create-maximum-number/"
   }
 ]
