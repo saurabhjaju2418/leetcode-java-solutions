@@ -2308,5 +2308,115 @@
     "time": "O(d)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/palindrome-number/"
+  },
+  {
+    "number": 63,
+    "title": "Unique Paths II",
+    "slug": "unique-paths-ii",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0063UniquePathsII.java",
+    "time": "O(m * n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/unique-paths-ii/"
+  },
+  {
+    "number": 64,
+    "title": "Minimum Path Sum",
+    "slug": "minimum-path-sum",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0064MinimumPathSum.java",
+    "time": "O(m * n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/minimum-path-sum/"
+  },
+  {
+    "number": 123,
+    "title": "Best Time to Buy and Sell Stock III",
+    "slug": "best-time-to-buy-and-sell-stock-iii",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0123BestTimeToBuyAndSellStockIII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/"
+  },
+  {
+    "number": 188,
+    "title": "Best Time to Buy and Sell Stock IV",
+    "slug": "best-time-to-buy-and-sell-stock-iv",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0188BestTimeToBuyAndSellStockIV.java",
+    "time": "O(k * n)",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/"
+  },
+  {
+    "number": 172,
+    "title": "Factorial Trailing Zeroes",
+    "slug": "factorial-trailing-zeroes",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0172FactorialTrailingZeroes.java",
+    "time": "O(log_5 n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/factorial-trailing-zeroes/"
+  },
+  {
+    "number": 69,
+    "title": "Sqrt(x)",
+    "slug": "sqrtx",
+    "difficulty": "Easy",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0069SqrtX.java",
+    "time": "O(log x)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/sqrtx/"
+  },
+  {
+    "number": 149,
+    "title": "Max Points on a Line",
+    "slug": "max-points-on-a-line",
+    "difficulty": "Hard",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0149MaxPointsOnALine.java",
+    "time": "O(n^2)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/max-points-on-a-line/"
+  },
+  {
+    "number": 118,
+    "title": "Pascal's Triangle",
+    "slug": "pascals-triangle",
+    "difficulty": "Easy",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0118PascalsTriangle.java",
+    "time": "O(n^2)",
+    "space": "O(n^2)",
+    "url": "https://leetcode.com/problems/pascals-triangle/"
+  },
+  {
+    "number": 75,
+    "title": "Sort Colors",
+    "slug": "sort-colors",
+    "difficulty": "Medium",
+    "pattern": "Two Pointers",
+    "file": "src/main/java/com/saurabhjaju/leetcode/twopointers/P0075SortColors.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/sort-colors/"
+  },
+  {
+    "number": 8,
+    "title": "String to Integer (atoi)",
+    "slug": "string-to-integer-atoi",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0008StringToIntegerAtoi.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/string-to-integer-atoi/"
   }
 ]
