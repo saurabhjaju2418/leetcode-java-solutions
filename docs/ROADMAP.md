@@ -40,9 +40,11 @@ because they give the best coverage per problem:
    batch 4 added 994, 210, 684, 127, 743, 1584, 778, 332, 787, 746;
    batch 5 added 416, 309, 518, 494, 97, 329, 115, 72, 312, 10;
    batch 6 added 45, 134, 846, 1899, 763, 678, 1851, 202, 66, 50;
-   140 total). Graphs, advanced graphs, dynamic programming, and greedy
-   from NeetCode 150 are done (premium-only 271, 286, and 269 skipped).
-   Next: remaining intervals, math & geometry, and bit manipulation picks.
+   batch 7 added 43, 2013, 7, 136 (finishing the free NeetCode 150 picks)
+   plus Top Interview 150 array picks 88, 27, 26, 80, 169, 189;
+   150 total). Graphs, advanced graphs, dynamic programming, and greedy
+   from NeetCode 150 are done (premium-only 271, 286, 269, 252, and 253
+   skipped). Next: remaining Top Interview 150 picks.
 3. Remaining **Top Interview 150** problems (adds math, geometry, and
    divide-and-conquer coverage).
 

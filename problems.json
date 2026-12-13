@@ -1538,5 +1538,115 @@
     "time": "O(log n)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/powx-n/"
+  },
+  {
+    "number": 43,
+    "title": "Multiply Strings",
+    "slug": "multiply-strings",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0043MultiplyStrings.java",
+    "time": "O(m * n)",
+    "space": "O(m + n)",
+    "url": "https://leetcode.com/problems/multiply-strings/"
+  },
+  {
+    "number": 2013,
+    "title": "Detect Squares",
+    "slug": "detect-squares",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P2013DetectSquares.java",
+    "time": "O(n) per count",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/detect-squares/"
+  },
+  {
+    "number": 7,
+    "title": "Reverse Integer",
+    "slug": "reverse-integer",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0007ReverseInteger.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/reverse-integer/"
+  },
+  {
+    "number": 136,
+    "title": "Single Number",
+    "slug": "single-number",
+    "difficulty": "Easy",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0136SingleNumber.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/single-number/"
+  },
+  {
+    "number": 88,
+    "title": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0088MergeSortedArray.java",
+    "time": "O(m + n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/merge-sorted-array/"
+  },
+  {
+    "number": 27,
+    "title": "Remove Element",
+    "slug": "remove-element",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0027RemoveElement.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-element/"
+  },
+  {
+    "number": 26,
+    "title": "Remove Duplicates from Sorted Array",
+    "slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0026RemoveDuplicatesFromSortedArray.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+  },
+  {
+    "number": 80,
+    "title": "Remove Duplicates from Sorted Array II",
+    "slug": "remove-duplicates-from-sorted-array-ii",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0080RemoveDuplicatesFromSortedArrayII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/"
+  },
+  {
+    "number": 169,
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0169MajorityElement.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/majority-element/"
+  },
+  {
+    "number": 189,
+    "title": "Rotate Array",
+    "slug": "rotate-array",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0189RotateArray.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/rotate-array/"
   }
 ]
