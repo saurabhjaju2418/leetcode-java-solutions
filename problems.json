@@ -2968,5 +2968,115 @@
     "time": "O(C(9, k))",
     "space": "O(k)",
     "url": "https://leetcode.com/problems/combination-sum-iii/"
+  },
+  {
+    "number": 218,
+    "title": "The Skyline Problem",
+    "slug": "the-skyline-problem",
+    "difficulty": "Hard",
+    "pattern": "Intervals",
+    "file": "src/main/java/com/saurabhjaju/leetcode/intervals/P0218TheSkylineProblem.java",
+    "time": "O(n log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/the-skyline-problem/"
+  },
+  {
+    "number": 219,
+    "title": "Contains Duplicate II",
+    "slug": "contains-duplicate-ii",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0219ContainsDuplicateII.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/contains-duplicate-ii/"
+  },
+  {
+    "number": 220,
+    "title": "Contains Duplicate III",
+    "slug": "contains-duplicate-iii",
+    "difficulty": "Hard",
+    "pattern": "Sliding Window",
+    "file": "src/main/java/com/saurabhjaju/leetcode/slidingwindow/P0220ContainsDuplicateIII.java",
+    "time": "O(n log k)",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/contains-duplicate-iii/"
+  },
+  {
+    "number": 221,
+    "title": "Maximal Square",
+    "slug": "maximal-square",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0221MaximalSquare.java",
+    "time": "O(m * n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/maximal-square/"
+  },
+  {
+    "number": 223,
+    "title": "Rectangle Area",
+    "slug": "rectangle-area",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0223RectangleArea.java",
+    "time": "O(1)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/rectangle-area/"
+  },
+  {
+    "number": 225,
+    "title": "Implement Stack using Queues",
+    "slug": "implement-stack-using-queues",
+    "difficulty": "Easy",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0225ImplementStackUsingQueues.java",
+    "time": "O(n) push, O(1) pop/top",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/implement-stack-using-queues/"
+  },
+  {
+    "number": 229,
+    "title": "Majority Element II",
+    "slug": "majority-element-ii",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0229MajorityElementII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/majority-element-ii/"
+  },
+  {
+    "number": 231,
+    "title": "Power of Two",
+    "slug": "power-of-two",
+    "difficulty": "Easy",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0231PowerOfTwo.java",
+    "time": "O(1)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/power-of-two/"
+  },
+  {
+    "number": 232,
+    "title": "Implement Queue using Stacks",
+    "slug": "implement-queue-using-stacks",
+    "difficulty": "Easy",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0232ImplementQueueUsingStacks.java",
+    "time": "O(1) amortised",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/implement-queue-using-stacks/"
+  },
+  {
+    "number": 233,
+    "title": "Number of Digit One",
+    "slug": "number-of-digit-one",
+    "difficulty": "Hard",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0233NumberOfDigitOne.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/number-of-digit-one/"
   }
 ]
