@@ -36,7 +36,7 @@ public class P0166FractionToRecurringDecimal {
         Map<Long, Integer> seenAt = new HashMap<>();
         while (remainder != 0) {
             if (seenAt.containsKey(remainder)) {
-                sb.insert(seenAt.get(remainder), '(');
+                sb.insert(seenAt.get(remainder).intValue(), '(');
                 sb.append(')');
                 break;
             }
