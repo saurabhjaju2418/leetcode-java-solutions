@@ -2088,5 +2088,115 @@
     "time": "O(n)",
     "space": "O(1) extra",
     "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/"
+  },
+  {
+    "number": 399,
+    "title": "Evaluate Division",
+    "slug": "evaluate-division",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0399EvaluateDivision.java",
+    "time": "O(q * (v + e))",
+    "space": "O(v + e)",
+    "url": "https://leetcode.com/problems/evaluate-division/"
+  },
+  {
+    "number": 909,
+    "title": "Snakes and Ladders",
+    "slug": "snakes-and-ladders",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0909SnakesAndLadders.java",
+    "time": "O(n^2)",
+    "space": "O(n^2)",
+    "url": "https://leetcode.com/problems/snakes-and-ladders/"
+  },
+  {
+    "number": 433,
+    "title": "Minimum Genetic Mutation",
+    "slug": "minimum-genetic-mutation",
+    "difficulty": "Medium",
+    "pattern": "Graphs",
+    "file": "src/main/java/com/saurabhjaju/leetcode/graphs/P0433MinimumGeneticMutation.java",
+    "time": "O(b * L)",
+    "space": "O(b)",
+    "url": "https://leetcode.com/problems/minimum-genetic-mutation/"
+  },
+  {
+    "number": 77,
+    "title": "Combinations",
+    "slug": "combinations",
+    "difficulty": "Medium",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0077Combinations.java",
+    "time": "O(k * C(n, k))",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/combinations/"
+  },
+  {
+    "number": 52,
+    "title": "N-Queens II",
+    "slug": "n-queens-ii",
+    "difficulty": "Hard",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0052NQueensII.java",
+    "time": "O(n!)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/n-queens-ii/"
+  },
+  {
+    "number": 108,
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "slug": "convert-sorted-array-to-binary-search-tree",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0108ConvertSortedArrayToBinarySearchTree.java",
+    "time": "O(n)",
+    "space": "O(log n)",
+    "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/"
+  },
+  {
+    "number": 427,
+    "title": "Construct Quad Tree",
+    "slug": "construct-quad-tree",
+    "difficulty": "Medium",
+    "pattern": "Matrix",
+    "file": "src/main/java/com/saurabhjaju/leetcode/matrix/P0427ConstructQuadTree.java",
+    "time": "O(n^2)",
+    "space": "O(n^2)",
+    "url": "https://leetcode.com/problems/construct-quad-tree/"
+  },
+  {
+    "number": 918,
+    "title": "Maximum Sum Circular Subarray",
+    "slug": "maximum-sum-circular-subarray",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0918MaximumSumCircularSubarray.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/"
+  },
+  {
+    "number": 35,
+    "title": "Search Insert Position",
+    "slug": "search-insert-position",
+    "difficulty": "Easy",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0035SearchInsertPosition.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/search-insert-position/"
+  },
+  {
+    "number": 162,
+    "title": "Find Peak Element",
+    "slug": "find-peak-element",
+    "difficulty": "Medium",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0162FindPeakElement.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/find-peak-element/"
   }
 ]
