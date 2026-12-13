@@ -35,9 +35,10 @@ Complete the well-known interview shortlists first, pattern by pattern,
 because they give the best coverage per problem:
 
 1. ~~Remaining **Blind 75** problems~~ - **complete** as of batch 2.
-2. Remaining **NeetCode 150** problems (next batch: roughly 50 problems
-   covering the rest of the list - advanced graphs, 2-D dynamic
-   programming, and more tree/heap variants).
+2. Remaining **NeetCode 150** problems - in progress in batches of 10
+   (batch 3 added 567, 239, 4, 138, 287, 146, 25, 355, 695, 130;
+   110 total). Next: the rest of graphs / advanced graphs, 2-D dynamic
+   programming, greedy, intervals, math, and bit manipulation picks.
 3. Remaining **Top Interview 150** problems (adds math, geometry, and
    divide-and-conquer coverage).
 
