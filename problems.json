@@ -2418,5 +2418,115 @@
     "time": "O(n)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/string-to-integer-atoi/"
+  },
+  {
+    "number": 16,
+    "title": "3Sum Closest",
+    "slug": "3sum-closest",
+    "difficulty": "Medium",
+    "pattern": "Two Pointers",
+    "file": "src/main/java/com/saurabhjaju/leetcode/twopointers/P0016ThreeSumClosest.java",
+    "time": "O(n^2)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/3sum-closest/"
+  },
+  {
+    "number": 18,
+    "title": "4Sum",
+    "slug": "4sum",
+    "difficulty": "Medium",
+    "pattern": "Two Pointers",
+    "file": "src/main/java/com/saurabhjaju/leetcode/twopointers/P0018FourSum.java",
+    "time": "O(n^3)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/4sum/"
+  },
+  {
+    "number": 24,
+    "title": "Swap Nodes in Pairs",
+    "slug": "swap-nodes-in-pairs",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0024SwapNodesInPairs.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/swap-nodes-in-pairs/"
+  },
+  {
+    "number": 29,
+    "title": "Divide Two Integers",
+    "slug": "divide-two-integers",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0029DivideTwoIntegers.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/divide-two-integers/"
+  },
+  {
+    "number": 31,
+    "title": "Next Permutation",
+    "slug": "next-permutation",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0031NextPermutation.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/next-permutation/"
+  },
+  {
+    "number": 32,
+    "title": "Longest Valid Parentheses",
+    "slug": "longest-valid-parentheses",
+    "difficulty": "Hard",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0032LongestValidParentheses.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/longest-valid-parentheses/"
+  },
+  {
+    "number": 37,
+    "title": "Sudoku Solver",
+    "slug": "sudoku-solver",
+    "difficulty": "Hard",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0037SudokuSolver.java",
+    "time": "O(9^k)",
+    "space": "O(81)",
+    "url": "https://leetcode.com/problems/sudoku-solver/"
+  },
+  {
+    "number": 38,
+    "title": "Count and Say",
+    "slug": "count-and-say",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0038CountAndSay.java",
+    "time": "O(n * L)",
+    "space": "O(L)",
+    "url": "https://leetcode.com/problems/count-and-say/"
+  },
+  {
+    "number": 41,
+    "title": "First Missing Positive",
+    "slug": "first-missing-positive",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0041FirstMissingPositive.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/first-missing-positive/"
+  },
+  {
+    "number": 44,
+    "title": "Wildcard Matching",
+    "slug": "wildcard-matching",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0044WildcardMatching.java",
+    "time": "O(n * m)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/wildcard-matching/"
   }
 ]
