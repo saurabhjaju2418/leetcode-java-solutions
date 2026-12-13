@@ -2198,5 +2198,115 @@
     "time": "O(log n)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/find-peak-element/"
+  },
+  {
+    "number": 122,
+    "title": "Best Time to Buy and Sell Stock II",
+    "slug": "best-time-to-buy-and-sell-stock-ii",
+    "difficulty": "Medium",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0122BestTimeToBuyAndSellStockII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+  },
+  {
+    "number": 68,
+    "title": "Text Justification",
+    "slug": "text-justification",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0068TextJustification.java",
+    "time": "O(n * maxWidth)",
+    "space": "O(maxWidth)",
+    "url": "https://leetcode.com/problems/text-justification/"
+  },
+  {
+    "number": 227,
+    "title": "Basic Calculator II",
+    "slug": "basic-calculator-ii",
+    "difficulty": "Medium",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0227BasicCalculatorII.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/basic-calculator-ii/"
+  },
+  {
+    "number": 120,
+    "title": "Triangle",
+    "slug": "triangle",
+    "difficulty": "Medium",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0120Triangle.java",
+    "time": "O(n^2)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/triangle/"
+  },
+  {
+    "number": 34,
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "difficulty": "Medium",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0034FindFirstAndLastPositionOfElementInSortedArray.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+  },
+  {
+    "number": 373,
+    "title": "Find K Pairs with Smallest Sums",
+    "slug": "find-k-pairs-with-smallest-sums",
+    "difficulty": "Medium",
+    "pattern": "Heap / Priority Queue",
+    "file": "src/main/java/com/saurabhjaju/leetcode/heap/P0373FindKPairsWithSmallestSums.java",
+    "time": "O(k log k)",
+    "space": "O(k)",
+    "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/"
+  },
+  {
+    "number": 502,
+    "title": "IPO",
+    "slug": "ipo",
+    "difficulty": "Hard",
+    "pattern": "Heap / Priority Queue",
+    "file": "src/main/java/com/saurabhjaju/leetcode/heap/P0502IPO.java",
+    "time": "O(n log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/ipo/"
+  },
+  {
+    "number": 67,
+    "title": "Add Binary",
+    "slug": "add-binary",
+    "difficulty": "Easy",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0067AddBinary.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/add-binary/"
+  },
+  {
+    "number": 137,
+    "title": "Single Number II",
+    "slug": "single-number-ii",
+    "difficulty": "Medium",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0137SingleNumberII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/single-number-ii/"
+  },
+  {
+    "number": 9,
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0009PalindromeNumber.java",
+    "time": "O(d)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/palindrome-number/"
   }
 ]
