@@ -1648,5 +1648,115 @@
     "time": "O(n)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/rotate-array/"
+  },
+  {
+    "number": 274,
+    "title": "H-Index",
+    "slug": "h-index",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0274HIndex.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/h-index/"
+  },
+  {
+    "number": 380,
+    "title": "Insert Delete GetRandom O(1)",
+    "slug": "insert-delete-getrandom-o1",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0380InsertDeleteGetRandomO1.java",
+    "time": "O(1) average per operation",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/"
+  },
+  {
+    "number": 135,
+    "title": "Candy",
+    "slug": "candy",
+    "difficulty": "Hard",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0135Candy.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/candy/"
+  },
+  {
+    "number": 13,
+    "title": "Roman to Integer",
+    "slug": "roman-to-integer",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0013RomanToInteger.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/roman-to-integer/"
+  },
+  {
+    "number": 12,
+    "title": "Integer to Roman",
+    "slug": "integer-to-roman",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0012IntegerToRoman.java",
+    "time": "O(1)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/integer-to-roman/"
+  },
+  {
+    "number": 58,
+    "title": "Length of Last Word",
+    "slug": "length-of-last-word",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0058LengthOfLastWord.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/length-of-last-word/"
+  },
+  {
+    "number": 14,
+    "title": "Longest Common Prefix",
+    "slug": "longest-common-prefix",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0014LongestCommonPrefix.java",
+    "time": "O(n * m)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/longest-common-prefix/"
+  },
+  {
+    "number": 151,
+    "title": "Reverse Words in a String",
+    "slug": "reverse-words-in-a-string",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0151ReverseWordsInAString.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/reverse-words-in-a-string/"
+  },
+  {
+    "number": 6,
+    "title": "Zigzag Conversion",
+    "slug": "zigzag-conversion",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0006ZigzagConversion.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/zigzag-conversion/"
+  },
+  {
+    "number": 28,
+    "title": "Find the Index of the First Occurrence in a String",
+    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+    "difficulty": "Easy",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0028FindTheIndexOfTheFirstOccurrenceInAString.java",
+    "time": "O(n + m)",
+    "space": "O(m)",
+    "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"
   }
 ]
