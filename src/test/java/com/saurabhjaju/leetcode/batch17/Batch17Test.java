@@ -1,6 +1,7 @@
 package com.saurabhjaju.leetcode.batch17;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.saurabhjaju.leetcode.dynamicprogramming.P0096UniqueBinarySearchTrees;
@@ -89,7 +90,7 @@ class Batch17Test {
         assertEquals(-3, root.left.right.val);
         assertEquals(5, root.right.val);
         assertEquals(9, root.right.right.val);
-        assertEquals(null, s.sortedListToBST(null));
+        assertNull(s.sortedListToBST(null));
     }
 
     @Test
