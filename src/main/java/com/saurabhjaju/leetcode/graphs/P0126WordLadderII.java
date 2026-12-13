@@ -32,29 +32,29 @@ public class P0126WordLadderII {
             return result;
         }
         Map<String, List<String>> parents = new HashMap<>();
-        Set<String> visited = new HashSet<>();
+        Map<String, Integer> distance = new HashMap<>();
         Queue<String> queue = new ArrayDeque<>();
         queue.offer(beginWord);
-        visited.add(beginWord);
+        distance.put(beginWord, 0);
         boolean found = false;
         while (!queue.isEmpty() && !found) {
             int size = queue.size();
-            Set<String> levelVisited = new HashSet<>();
             for (int i = 0; i < size; i++) {
                 String word = queue.poll();
+                int nextDistance = distance.get(word) + 1;
                 for (String next : neighbours(word, dictionary)) {
                     if (next.equals(endWord)) {
                         found = true;
                     }
-                    if (!visited.contains(next)) {
+                    if (!distance.containsKey(next)) {
+                        distance.put(next, nextDistance);
+                        queue.offer(next);
                         parents.computeIfAbsent(next, k -> new ArrayList<>()).add(word);
-                        if (levelVisited.add(next)) {
-                            queue.offer(next);
-                        }
+                    } else if (distance.get(next) == nextDistance) {
+                        parents.computeIfAbsent(next, k -> new ArrayList<>()).add(word);
                     }
                 }
             }
-            visited.addAll(levelVisited);
         }
         if (found) {
             List<String> path = new ArrayList<>(List.of(endWord));
