@@ -2528,5 +2528,115 @@
     "time": "O(n * m)",
     "space": "O(1)",
     "url": "https://leetcode.com/problems/wildcard-matching/"
+  },
+  {
+    "number": 47,
+    "title": "Permutations II",
+    "slug": "permutations-ii",
+    "difficulty": "Medium",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0047PermutationsII.java",
+    "time": "O(n * n!)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/permutations-ii/"
+  },
+  {
+    "number": 59,
+    "title": "Spiral Matrix II",
+    "slug": "spiral-matrix-ii",
+    "difficulty": "Medium",
+    "pattern": "Matrix",
+    "file": "src/main/java/com/saurabhjaju/leetcode/matrix/P0059SpiralMatrixII.java",
+    "time": "O(n^2)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/spiral-matrix-ii/"
+  },
+  {
+    "number": 60,
+    "title": "Permutation Sequence",
+    "slug": "permutation-sequence",
+    "difficulty": "Hard",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0060PermutationSequence.java",
+    "time": "O(n^2)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/permutation-sequence/"
+  },
+  {
+    "number": 65,
+    "title": "Valid Number",
+    "slug": "valid-number",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0065ValidNumber.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/valid-number/"
+  },
+  {
+    "number": 81,
+    "title": "Search in Rotated Sorted Array II",
+    "slug": "search-in-rotated-sorted-array-ii",
+    "difficulty": "Medium",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0081SearchInRotatedSortedArrayII.java",
+    "time": "O(n) worst case",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"
+  },
+  {
+    "number": 83,
+    "title": "Remove Duplicates from Sorted List",
+    "slug": "remove-duplicates-from-sorted-list",
+    "difficulty": "Easy",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0083RemoveDuplicatesFromSortedList.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/"
+  },
+  {
+    "number": 85,
+    "title": "Maximal Rectangle",
+    "slug": "maximal-rectangle",
+    "difficulty": "Hard",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0085MaximalRectangle.java",
+    "time": "O(rows * cols)",
+    "space": "O(cols)",
+    "url": "https://leetcode.com/problems/maximal-rectangle/"
+  },
+  {
+    "number": 87,
+    "title": "Scramble String",
+    "slug": "scramble-string",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0087ScrambleString.java",
+    "time": "O(n^4)",
+    "space": "O(n^3)",
+    "url": "https://leetcode.com/problems/scramble-string/"
+  },
+  {
+    "number": 89,
+    "title": "Gray Code",
+    "slug": "gray-code",
+    "difficulty": "Medium",
+    "pattern": "Bit Manipulation",
+    "file": "src/main/java/com/saurabhjaju/leetcode/bitmanipulation/P0089GrayCode.java",
+    "time": "O(2^n)",
+    "space": "O(1) extra",
+    "url": "https://leetcode.com/problems/gray-code/"
+  },
+  {
+    "number": 93,
+    "title": "Restore IP Addresses",
+    "slug": "restore-ip-addresses",
+    "difficulty": "Medium",
+    "pattern": "Backtracking",
+    "file": "src/main/java/com/saurabhjaju/leetcode/backtracking/P0093RestoreIpAddresses.java",
+    "time": "O(1)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/restore-ip-addresses/"
   }
 ]

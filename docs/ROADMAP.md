@@ -58,7 +58,9 @@ because they give the best coverage per problem:
    149, 118, 75, 8; 220 total;
    batch 15 started the ascending-number sweep of remaining free
    algorithm problems: 16, 18, 24, 29, 31, 32, 37, 38, 41, 44;
-   230 total). Graphs, advanced graphs, dynamic programming, and greedy
+   230 total;
+   batch 16 added 47, 59, 60, 65, 81, 83, 85, 87, 89, 93;
+   240 total). Graphs, advanced graphs, dynamic programming, and greedy
    from NeetCode 150 are done (premium-only 271, 286, 269, 252, and 253
    skipped). Next: continue the ascending-number sweep of remaining free algorithm problems, skipping premium-locked numbers.
 3. Remaining **Top Interview 150** problems (adds math, geometry, and
