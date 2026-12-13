@@ -101,7 +101,7 @@ class Batch18Test {
         assertEquals(1, s.findMin(new int[] {1, 3, 5}));
         assertEquals(0, s.findMin(new int[] {2, 2, 2, 0, 1}));
         assertEquals(1, s.findMin(new int[] {3, 3, 1, 3}));
-        assertEquals(10, s.findMin(new int[] {10, 1, 10, 10, 10}));
+        assertEquals(1, s.findMin(new int[] {10, 1, 10, 10, 10}));
         assertEquals(1, s.findMin(new int[] {1}));
     }
 
