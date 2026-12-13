@@ -57,7 +57,7 @@ class Batch13Test {
                 List.of(2), List.of(3, 4), List.of(6, 5, 7),
                 List.of(4, 1, 8, 3))));
         assertEquals(-10, s.minimumTotal(List.of(List.of(-10))));
-        assertEquals(5, s.minimumTotal(List.of(
+        assertEquals(4, s.minimumTotal(List.of(
                 List.of(1), List.of(2, 3), List.of(1, 5, 1))));
     }
 
