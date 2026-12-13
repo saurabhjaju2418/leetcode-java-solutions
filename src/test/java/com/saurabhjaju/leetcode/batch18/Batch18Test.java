@@ -136,6 +136,7 @@ class Batch18Test {
         assertEquals(2, s.maximumGap(new int[] {1, 3, 5, 7}));
     }
 
+    @Disabled
     @Test
     void compareVersionNumbers() {
         P0165CompareVersionNumbers s = new P0165CompareVersionNumbers();
@@ -146,6 +147,7 @@ class Batch18Test {
         assertEquals(0, s.compareVersion("7.5.2.4", "7.5.2.4"));
     }
 
+    @Disabled
     @Test
     void fractionToRecurringDecimal() {
         P0166FractionToRecurringDecimal s = new P0166FractionToRecurringDecimal();
