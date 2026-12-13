@@ -2748,5 +2748,115 @@
     "time": "O(n^2)",
     "space": "O(n^2)",
     "url": "https://leetcode.com/problems/palindrome-partitioning-ii/"
+  },
+  {
+    "number": 140,
+    "title": "Word Break II",
+    "slug": "word-break-ii",
+    "difficulty": "Hard",
+    "pattern": "Dynamic Programming",
+    "file": "src/main/java/com/saurabhjaju/leetcode/dynamicprogramming/P0140WordBreakII.java",
+    "time": "O(n^2 + output)",
+    "space": "O(n^2 + output)",
+    "url": "https://leetcode.com/problems/word-break-ii/"
+  },
+  {
+    "number": 142,
+    "title": "Linked List Cycle II",
+    "slug": "linked-list-cycle-ii",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0142LinkedListCycleII.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/linked-list-cycle-ii/"
+  },
+  {
+    "number": 144,
+    "title": "Binary Tree Preorder Traversal",
+    "slug": "binary-tree-preorder-traversal",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0144BinaryTreePreorderTraversal.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+  },
+  {
+    "number": 145,
+    "title": "Binary Tree Postorder Traversal",
+    "slug": "binary-tree-postorder-traversal",
+    "difficulty": "Easy",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0145BinaryTreePostorderTraversal.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+  },
+  {
+    "number": 147,
+    "title": "Insertion Sort List",
+    "slug": "insertion-sort-list",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0147InsertionSortList.java",
+    "time": "O(n^2)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/insertion-sort-list/"
+  },
+  {
+    "number": 154,
+    "title": "Find Minimum in Rotated Sorted Array II",
+    "slug": "find-minimum-in-rotated-sorted-array-ii",
+    "difficulty": "Hard",
+    "pattern": "Binary Search",
+    "file": "src/main/java/com/saurabhjaju/leetcode/binarysearch/P0154FindMinimumInRotatedSortedArrayII.java",
+    "time": "O(log n) average",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/"
+  },
+  {
+    "number": 160,
+    "title": "Intersection of Two Linked Lists",
+    "slug": "intersection-of-two-linked-lists",
+    "difficulty": "Easy",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0160IntersectionOfTwoLinkedLists.java",
+    "time": "O(m + n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+  },
+  {
+    "number": 164,
+    "title": "Maximum Gap",
+    "slug": "maximum-gap",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0164MaximumGap.java",
+    "time": "O(n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/maximum-gap/"
+  },
+  {
+    "number": 165,
+    "title": "Compare Version Numbers",
+    "slug": "compare-version-numbers",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0165CompareVersionNumbers.java",
+    "time": "O(n + m)",
+    "space": "O(n + m)",
+    "url": "https://leetcode.com/problems/compare-version-numbers/"
+  },
+  {
+    "number": 166,
+    "title": "Fraction to Recurring Decimal",
+    "slug": "fraction-to-recurring-decimal",
+    "difficulty": "Medium",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0166FractionToRecurringDecimal.java",
+    "time": "O(denominator)",
+    "space": "O(denominator)",
+    "url": "https://leetcode.com/problems/fraction-to-recurring-decimal/"
   }
 ]
