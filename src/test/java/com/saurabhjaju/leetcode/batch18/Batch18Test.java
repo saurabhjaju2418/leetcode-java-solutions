@@ -18,7 +18,6 @@ import com.saurabhjaju.leetcode.model.TreeNode;
 import com.saurabhjaju.leetcode.trees.P0144BinaryTreePreorderTraversal;
 import com.saurabhjaju.leetcode.trees.P0145BinaryTreePostorderTraversal;
 import java.util.List;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 class Batch18Test {
@@ -31,7 +30,6 @@ class Batch18Test {
         return out;
     }
 
-    @Disabled
     @Test
     void wordBreakII() {
         P0140WordBreakII s = new P0140WordBreakII();
@@ -45,7 +43,6 @@ class Batch18Test {
         assertEquals(List.of("a a"), s.wordBreak("aa", List.of("a")));
     }
 
-    @Disabled
     @Test
     void linkedListCycleII() {
         P0142LinkedListCycleII s = new P0142LinkedListCycleII();
@@ -66,7 +63,6 @@ class Batch18Test {
         assertSame(self, s.detectCycle(self));
     }
 
-    @Disabled
     @Test
     void preorderTraversal() {
         P0144BinaryTreePreorderTraversal s = new P0144BinaryTreePreorderTraversal();
@@ -76,7 +72,6 @@ class Batch18Test {
         assertEquals(List.of(1), s.preorderTraversal(new TreeNode(1)));
     }
 
-    @Disabled
     @Test
     void postorderTraversal() {
         P0145BinaryTreePostorderTraversal s = new P0145BinaryTreePostorderTraversal();
@@ -87,7 +82,6 @@ class Batch18Test {
         assertEquals(List.of(2, 3, 1), s.postorderTraversal(root2));
     }
 
-    @Disabled
     @Test
     void insertionSortList() {
         P0147InsertionSortList s = new P0147InsertionSortList();
@@ -100,7 +94,6 @@ class Batch18Test {
         assertNull(s.insertionSortList(null));
     }
 
-    @Disabled
     @Test
     void findMinRotatedII() {
         P0154FindMinimumInRotatedSortedArrayII s =
@@ -112,7 +105,6 @@ class Batch18Test {
         assertEquals(1, s.findMin(new int[] {1}));
     }
 
-    @Disabled
     @Test
     void intersectionOfTwoLinkedLists() {
         P0160IntersectionOfTwoLinkedLists s = new P0160IntersectionOfTwoLinkedLists();
@@ -125,7 +117,6 @@ class Batch18Test {
         assertNull(s.getIntersectionNode(c, d));
     }
 
-    @Disabled
     @Test
     void maximumGap() {
         P0164MaximumGap s = new P0164MaximumGap();
@@ -136,7 +127,6 @@ class Batch18Test {
         assertEquals(2, s.maximumGap(new int[] {1, 3, 5, 7}));
     }
 
-    @Disabled
     @Test
     void compareVersionNumbers() {
         P0165CompareVersionNumbers s = new P0165CompareVersionNumbers();
@@ -147,7 +137,6 @@ class Batch18Test {
         assertEquals(0, s.compareVersion("7.5.2.4", "7.5.2.4"));
     }
 
-    @Disabled
     @Test
     void fractionToRecurringDecimal() {
         P0166FractionToRecurringDecimal s = new P0166FractionToRecurringDecimal();
