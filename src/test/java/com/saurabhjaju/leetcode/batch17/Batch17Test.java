@@ -131,7 +131,6 @@ class Batch17Test {
                 new ArrayList<>(s.findLadders("a", "c", List.of("a", "b", "c"))));
     }
 
-    @org.junit.jupiter.api.Disabled
     @Test
     void palindromePartitioningII() {
         P0132PalindromePartitioningII s = new P0132PalindromePartitioningII();
