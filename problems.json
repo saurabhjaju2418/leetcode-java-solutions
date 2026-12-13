@@ -3408,5 +3408,115 @@
     "time": "O(k * (m + n))",
     "space": "O(m + n)",
     "url": "https://leetcode.com/problems/create-maximum-number/"
+  },
+  {
+    "number": 324,
+    "title": "Wiggle Sort II",
+    "slug": "wiggle-sort-ii",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0324WiggleSortII.java",
+    "time": "O(n log n)",
+    "space": "O(n)",
+    "url": "https://leetcode.com/problems/wiggle-sort-ii/"
+  },
+  {
+    "number": 326,
+    "title": "Power of Three",
+    "slug": "power-of-three",
+    "difficulty": "Easy",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0326PowerOfThree.java",
+    "time": "O(log n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/power-of-three/"
+  },
+  {
+    "number": 328,
+    "title": "Odd Even Linked List",
+    "slug": "odd-even-linked-list",
+    "difficulty": "Medium",
+    "pattern": "Linked List",
+    "file": "src/main/java/com/saurabhjaju/leetcode/linkedlist/P0328OddEvenLinkedList.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/odd-even-linked-list/"
+  },
+  {
+    "number": 330,
+    "title": "Patching Array",
+    "slug": "patching-array",
+    "difficulty": "Hard",
+    "pattern": "Greedy",
+    "file": "src/main/java/com/saurabhjaju/leetcode/greedy/P0330PatchingArray.java",
+    "time": "O(n + log target)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/patching-array/"
+  },
+  {
+    "number": 331,
+    "title": "Verify Preorder Serialization of a Binary Tree",
+    "slug": "verify-preorder-serialization-of-a-binary-tree",
+    "difficulty": "Medium",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0331VerifyPreorderSerializationOfABinaryTree.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree/"
+  },
+  {
+    "number": 334,
+    "title": "Increasing Triplet Subsequence",
+    "slug": "increasing-triplet-subsequence",
+    "difficulty": "Medium",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0334IncreasingTripletSubsequence.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/increasing-triplet-subsequence/"
+  },
+  {
+    "number": 335,
+    "title": "Self Crossing",
+    "slug": "self-crossing",
+    "difficulty": "Hard",
+    "pattern": "Math & Geometry",
+    "file": "src/main/java/com/saurabhjaju/leetcode/mathgeometry/P0335SelfCrossing.java",
+    "time": "O(n)",
+    "space": "O(1)",
+    "url": "https://leetcode.com/problems/self-crossing/"
+  },
+  {
+    "number": 336,
+    "title": "Palindrome Pairs",
+    "slug": "palindrome-pairs",
+    "difficulty": "Hard",
+    "pattern": "Arrays & Hashing",
+    "file": "src/main/java/com/saurabhjaju/leetcode/arrays/P0336PalindromePairs.java",
+    "time": "O(n * k^2)",
+    "space": "O(n * k)",
+    "url": "https://leetcode.com/problems/palindrome-pairs/"
+  },
+  {
+    "number": 337,
+    "title": "House Robber III",
+    "slug": "house-robber-iii",
+    "difficulty": "Medium",
+    "pattern": "Trees",
+    "file": "src/main/java/com/saurabhjaju/leetcode/trees/P0337HouseRobberIII.java",
+    "time": "O(n)",
+    "space": "O(h)",
+    "url": "https://leetcode.com/problems/house-robber-iii/"
+  },
+  {
+    "number": 341,
+    "title": "Flatten Nested List Iterator",
+    "slug": "flatten-nested-list-iterator",
+    "difficulty": "Medium",
+    "pattern": "Stack",
+    "file": "src/main/java/com/saurabhjaju/leetcode/stack/P0341FlattenNestedListIterator.java",
+    "time": "O(1) amortized per next",
+    "space": "O(depth)",
+    "url": "https://leetcode.com/problems/flatten-nested-list-iterator/"
   }
 ]
